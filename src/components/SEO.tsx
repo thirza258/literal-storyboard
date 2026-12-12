@@ -8,9 +8,9 @@ interface SEOProps {
   canonicalUrl?: string;
 }
 
-const DEFAULT_TITLE = "Literal Storyboard — AI Fantasy Game Agent & Interactive Storytelling RPG";
+const DEFAULT_TITLE = "Literal Storyboard — AI-Powered Living-World RPG";
 const DEFAULT_DESC =
-  "Embark on an epic quest in the kingdom of Eldoria with Literal Storyboard. Powered by Gemini 3.7 Flash AI agents and OpenRouter, featuring dynamic scene generation, procedural fantasy cartography, and real-time sentiment diplomacy mechanics.";
+  "Create a character, generate a persistent fantasy world, recruit companions, and shape faction politics in Literal Storyboard. The deterministic engine owns every rule; AI agents bring the world, dialogue, and quests to life.";
 
 export default function SEO({
   title = DEFAULT_TITLE,

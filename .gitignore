@@ -29,3 +29,7 @@ amplify_outputs*
 amplifyconfiguration*
 
 .env
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/

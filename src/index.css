@@ -4,7 +4,7 @@
   :root {
     --font-cinzel: 'Cinzel', serif;
     --font-medieval: 'MedievalSharp', cursive;
-    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', 'Noto Color Emoji', system-ui, -apple-system, sans-serif;
   }
 
   body {
@@ -20,15 +20,15 @@
 }
 
 .font-cinzel {
-  font-family: 'Cinzel', serif;
+  font-family: 'Cinzel', 'Noto Color Emoji', serif;
 }
 
 .font-cinzel-dec {
-  font-family: 'Cinzel Decorative', serif;
+  font-family: 'Cinzel Decorative', 'Noto Color Emoji', serif;
 }
 
 .font-medieval {
-  font-family: 'MedievalSharp', cursive;
+  font-family: 'MedievalSharp', 'Noto Color Emoji', cursive;
 }
 
 /* ---------------------------------------------------------------------------
@@ -199,5 +199,103 @@
 
   .ls-token {
     transition: none;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Preferences: text size, contrast, reduced motion
+--------------------------------------------------------------------------- */
+
+html[data-text-scale="sm"] {
+  font-size: 15px;
+}
+
+html[data-text-scale="lg"] {
+  font-size: 18px;
+}
+
+html[data-contrast="high"] body {
+  background-color: #000 !important;
+  color: #fff;
+}
+
+html[data-contrast="high"] .text-slate-300,
+html[data-contrast="high"] .text-slate-400,
+html[data-contrast="high"] .text-slate-500,
+html[data-contrast="high"] .text-slate-600 {
+  color: #e2e8f0 !important;
+}
+
+html[data-contrast="high"] .border-slate-800,
+html[data-contrast="high"] .border-slate-700,
+html[data-contrast="high"] .border-slate-600 {
+  border-color: #64748b !important;
+}
+
+html[data-contrast="high"] .bg-slate-950\/70,
+html[data-contrast="high"] .bg-slate-950\/60,
+html[data-contrast="high"] .bg-slate-900\/40 {
+  background-color: #020617 !important;
+}
+
+html[data-reduced-motion="true"] *,
+html[data-reduced-motion="true"] *::before,
+html[data-reduced-motion="true"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Consistent, visible keyboard focus across custom controls. */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #fbbf24;
+  outline-offset: 2px;
+}
+
+/* Scene art fades in rather than snapping, unless reduced motion is on. */
+.ls-scene-art {
+  animation: ls-fade-in 0.7s ease-out both;
+}
+
+/* Map points should stay crisp while the map is zoomed. */
+.ls-map-surface {
+  image-rendering: auto;
+  will-change: transform;
+}
+
+/* Make long AI paragraphs readable without letting lines run too wide. */
+.ls-prose {
+  max-width: 72ch;
+}
+
+/* Subtle divider used in game panels. */
+.ls-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(245, 158, 11, 0.35), transparent);
+}
+
+/* Mobile safe area for bottom navigation. */
+@supports (padding: env(safe-area-inset-bottom)) {
+  .ls-mobile-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* Respect the operating system preference even when the in-app toggle is off. */
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-reduced-motion="false"]) *,
+  html:not([data-reduced-motion="false"]) *::before,
+  html:not([data-reduced-motion="false"]) *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

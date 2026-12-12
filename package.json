@@ -1,29 +1,35 @@
 {
-  "name": "amplify-vite-react-template",
+  "name": "literal-storyboard",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
     "lint": "eslint . --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@aws-amplify/ui-react": "^6.15.5",
     "aws-amplify": "^6.20.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.2"
+    "react-router-dom": "^7.18.2",
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@aws-amplify/backend": "^1.24.0",
     "@aws-amplify/backend-cli": "^1.9.0",
     "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/postcss": "^4.3.3",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.4",
     "@vitejs/plugin-react": "^6.0.5",
+    "@vitest/ui": "^5.1.2",
     "aws-cdk": "^2.1136.0",
     "aws-cdk-lib": "^2.265.0",
     "constructs": "^10.8.1",
@@ -37,9 +43,11 @@
     "tsx": "^4.23.12",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.67.0",
-    "vite": "^8.2.1"
+    "vite": "^8.2.1",
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "@opentelemetry/core": "^2.10.0"
-  }
+  },
+  "description": "AI-powered living-world fantasy RPG with a deterministic engine and persistent local campaigns."
 }
