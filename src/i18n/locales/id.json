@@ -1,0 +1,711 @@
+{
+  "common": {
+    "brand": "Literal Storyboard",
+    "brandTagline": "RPG Dunia Hidup Bertenaga AI",
+    "gameAgent": "Agen Game AI",
+    "livingWorldRpg": "RPG Dunia Hidup",
+    "loading": "Memuat…",
+    "close": "Tutup",
+    "cancel": "Batal",
+    "save": "Simpan",
+    "continue": "Lanjutkan",
+    "create": "Buat",
+    "manage": "Kelola",
+    "open": "Buka",
+    "view": "Lihat",
+    "resume": "Lanjutkan",
+    "selected": "Dipilih",
+    "back": "Kembali",
+    "backToTop": "Kembali ke Atas",
+    "returnToHub": "Kembali ke Pusat Permainan",
+    "privacyPolicy": "Kebijakan Privasi",
+    "termsOfService": "Ketentuan Layanan",
+    "about": "Tentang",
+    "profile": "Profil",
+    "achievements": "Pencapaian",
+    "settings": "Pengaturan",
+    "level": "Level",
+    "chapter": "Bab",
+    "location": "Lokasi",
+    "playtime": "Waktu Bermain",
+    "days": "Hari",
+    "allies": "Sekutu",
+    "enemies": "Musuh",
+    "companion": "Rekan",
+    "lastUpdated": "Terakhir diperbarui",
+    "startQuest": "Mulai Misi",
+    "playQuest": "Mainkan Misi",
+    "mainMenu": "Menu Utama",
+    "returnToRealm": "Kembali ke Ikhtisar Alam",
+    "noCampaign": "Belum ada kampanye",
+    "campaignInProgress": "Kampanye sedang berlangsung",
+    "signedInAs": "Masuk secara lokal sebagai {{name}}",
+    "continueAdventure": "Lanjutkan Petualangan",
+    "beginCampaign": "Mulai Kampanye Baru",
+    "myCampaigns": "Kampanye Saya",
+    "adventureCreator": "Pembuat Petualangan",
+    "newCampaign": "Kampanye Baru",
+    "gameHub": "Pusat Permainan"
+  },
+  "nav": {
+    "aiAgents": "Agen AI",
+    "simulator": "Simulator",
+    "lore": "Lore",
+    "howToPlay": "Cara Bermain",
+    "about": "Tentang",
+    "playQuest": "Mainkan Misi",
+    "hub": "Pusat",
+    "campaigns": "Kampanye",
+    "new": "Baru",
+    "creator": "Pembuat",
+    "settings": "Pengaturan",
+    "achievements": "Pencapaian",
+    "profile": "Profil",
+    "mainNavigation": "Navigasi utama",
+    "footerNavigation": "Navigasi kaki halaman",
+    "mobileNavigation": "Navigasi seluler"
+  },
+  "footer": {
+    "tagline": "Sebuah RPG agen game AI yang inovatif, memadukan penceritaan OpenRouter dan Google Gemini 3.7 Flash, analisis sentimen waktu nyata, serta pembuatan peta fantasi prosedural.",
+    "hackathon": "Dibuat untuk AWS Game Builder Hackathon.",
+    "quickNavigation": "Navigasi Cepat",
+    "startQuest": "Mulai Misi",
+    "agentSandbox": "Sandbox Agen AI",
+    "agentArchitecture": "Arsitektur Agen",
+    "eldoriaLore": "Lore Eldoria",
+    "aboutProject": "Tentang Proyek",
+    "resources": "Sumber Terbuka & API",
+    "githubRepo": "Repositori GitHub",
+    "openrouter": "OpenRouter AI",
+    "awsAmplify": "AWS Amplify",
+    "copyright": "© {{year}} Tim Literal Storyboard. Didistribusikan di bawah Lisensi MIT. · Kebijakan Privasi · Ketentuan Layanan · Proyek ini berada di bawah nevatal.id untuk tujuan pendidikan.",
+    "kingdom": "Kerajaan Eldoria",
+    "backToTop": "Kembali ke Atas ↑",
+    "educational": "Literal Storyboard · eksperimen naratif AI edukatif oleh Nevatal.",
+    "disclaimer": "Ini adalah permainan fiksi yang bersifat edukatif. Konten yang dihasilkan AI ditinjau oleh mesin permainan deterministik; kampanye dan simpanan disimpan secara lokal di peramban Anda. Tidak diperlukan akun maupun sinkronisasi awan."
+  },
+  "landing": {
+    "meta": {
+      "title": "Literal Storyboard — Agen Game Fantasi AI & RPG Penceritaan Interaktif",
+      "description": "Rasakan penceritaan AI otonom di Eldoria. Agen game bertenaga Gemini menghasilkan babak cerita, melukis latar adegan yang hidup, dan menilai moralitas pemain melalui mekanisme sentimen nada."
+    },
+    "hero": {
+      "badge": "AWS Game Builder Hackathon",
+      "poweredBy": "Didukung Gemini 3.7 Flash & OpenRouter",
+      "titleLine1": "LITERAL",
+      "titleLine2": "STORYBOARD",
+      "subtitle": "Masuklah ke Eldoria, alam hidup tempat agen AI otonom merajut babak naratif yang reaktif, melukis pemandangan yang dihasilkan secara dinamis, dan menimbang nada moral kata-kata Anda untuk memahkotai pahlawan atau menempa musuh.",
+      "pillars": {
+        "storyBeats": "Babak Cerita AI",
+        "storyBeatsModel": "Gemini 3.7 Flash",
+        "scenePainter": "Pelukis Adegan",
+        "scenePainterModel": "Nano Banana 2",
+        "sentimentArbiter": "Arbiter Sentimen",
+        "sentimentArbiterModel": "Sekutu vs Musuh"
+      },
+      "ctaEmbark": "Berangkat dalam Misi",
+      "ctaSimulator": "Coba Simulator Agen",
+      "ctaLore": "Jelajahi Lore ↓",
+      "statusLive": "Mesin AI Aktif Langsung (OpenRouter Terhubung)",
+      "statusOffline": "Mode Siap Dimainkan Instan (Mesin Fantasi Tinggi Luring)",
+      "preview": {
+        "agentLabel": "Agen Alam Eldoria v1.0",
+        "liveSimulator": "Simulator Langsung",
+        "cityBadge": "📍 Kota Oakhaven",
+        "npcBadge": "NPC: Kapten Pengawal",
+        "playerToken": "Pengembara Anda",
+        "leadingBy": "Unggul +{{margin}} Sekutu",
+        "quote": "\"Bicaralah terus terang, pengembara. Agen-agen Malakar mengintai di balik setiap bayangan di pelabuhan ini.\"",
+        "tugOfWar": "Tarik Tambang (+{{margin}} untuk Menang)",
+        "arbiterQuote": "Arbiter Sentimen AI: \"Kata-katamu menunjukkan penghormatan pada hukum Eldoria.\""
+      },
+      "metrics": {
+        "cartographyValue": "100%",
+        "cartographyLabel": "Kartografi Prosedural",
+        "storyEngineValue": "Gemini 3.7",
+        "storyEngineLabel": "Mesin Cerita Flash",
+        "sentimentValue": "< 500ms",
+        "sentimentLabel": "Analisis Sentimen",
+        "setupValue": "Tanpa Persiapan",
+        "setupLabel": "Gratis Luring & Daring"
+      }
+    },
+    "simulator": {
+      "badge": "Sandbox Agen Langsung",
+      "titleBefore": "Rasakan ",
+      "titleHighlight": "Agen Game AI",
+      "subtitle": "Cobalah bertukar dialog dengan penduduk Eldoria di bawah ini. Pilih kata-kata Anda dengan hati-hati — Arbiter Sentimen AI kami menilai moralitas dan nada balasan Anda secara waktu nyata.",
+      "encounterWith": "Perjumpaan dengan {{npc}}",
+      "asks": "{{npc}} bertanya:",
+      "selectResponse": "Pilih jawaban Anda:",
+      "allyGained": "🤝 SEKUTU DIDAPAT (+1)",
+      "enemyCreated": "⚔️ MUSUH TERBENTUK (+1)",
+      "verdict": "Putusan Sentimen AI",
+      "scenarios": {
+        "dareth": {
+          "npc": "Dareth",
+          "location": "Kedai Rivergate",
+          "role": "Pemilik Kedai",
+          "beat": "Dareth mengelap meja kayu ek yang penuh luka saat Anda masuk dari senja. Bisik-bisik di antara para pengawal yang sedang minum pun berhenti.",
+          "question": "Mereka bilang para ksatria Raja Alden melarikan diri dari benteng dengan ekor di antara kaki. Mengapa kami harus mempertaruhkan panen kami demi takhta kosong?",
+          "options": {
+            "one": {
+              "text": "Sang Raja belum meninggalkan Eldoria; empat juara tengah bergerak menuju Shadowmoor saat ini untuk merebut kembali apa yang telah dicuri.",
+              "reason": "Mata Dareth bersinar oleh harapan yang kembali menyala. Ia menyodorkan sebun anggur melintasi meja dan bersumpah setia atas nama desanya."
+            },
+            "two": {
+              "text": "Simpanlah gandummu yang sedikit itu jika kau harus, pengecut. Ketika para hantu Malakar tiba, koinmu takkan menyelamatkanmu.",
+              "reason": "Dareth mengerutkan dahi dalam-dalam dan menunjuk ke pintu. Para tamu kedai berbalik membelakangi Anda dengan amarah yang pahit."
+            },
+            "three": {
+              "text": "Aku hanya memohon jalan lewat dan tempat berteduh. Apa pun takdir yang menimpa mahkota, keramahanmu akan tetap kukenang.",
+              "reason": "Dareth mengangguk dengan hati-hati, menghargai ketenangan dan rasa hormat Anda. Ia membisikkan tentang jalur pegunungan tersembunyi."
+            }
+          }
+        },
+        "valen": {
+          "npc": "Kapten Valen",
+          "location": "Benteng Ironclad",
+          "role": "Komandan Garnisun",
+          "beat": "Obor-obor besi menerangi aula tinggi. Valen berdiri di atas peta perang yang bertabur penanda besi hitam.",
+          "question": "Kami menguasai jalur barat, tetapi orang-orangku kian lelah oleh alarm palsu. Bukti apa yang kau bawa bahwa sang penyihir bergerak menuju gerbang kami?",
+          "options": {
+            "one": {
+              "text": "Kebusukan Shadowmoor telah meracuni sumur-sumur timur. Berdirilah bersama kami, Kapten, dan kita akan menghancurkan barisan depan mereka bersama-sama.",
+              "reason": "Valen menghantamkan tinjunya ke meja dengan penuh keyakinan. Ia menjanjikan lima puluh kavaleri berat untuk tujuan Anda."
+            },
+            "two": {
+              "text": "Jika orang-orangmu gemetar oleh bayangan, barangkali Eldoria butuh prajurit sungguhan untuk menjaga perbatasannya.",
+              "reason": "Rahang Valen menegang. Ia memerintahkan pengawalnya mengantar Anda turun dari benteng ke tengah hujan yang dingin."
+            },
+            "three": {
+              "text": "Aku tidak membawa pasukan, hanya kebenaran: setiap jam kita menunda, Mahkota Zamrud memberi makan ritual gelap Malakar.",
+              "reason": "Valen mendengarkan dengan saksama dan menawarkan pengintainya yang ulung untuk memandu Anda melewati tebing-tebing berbahaya."
+            }
+          }
+        },
+        "lyra": {
+          "npc": "Lyra sang Herbalis",
+          "location": "Pos Terdepan Silverwood",
+          "role": "Mistikus Hutan",
+          "beat": "Keranjang berisi nightshade kering dan pakis perak bergantung di bawah atap kayu yang rendah. Lyra merawat kuali kuningan yang mendidih perlahan.",
+          "question": "Pengembara, jalan di depan penuh kabut terkutuk. Banyak yang mencari kemuliaan hanya meninggalkan tulang-belulang mereka.",
+          "options": {
+            "one": {
+              "text": "Kami tidak mencari kemuliaan, melainkan kedamaian bagi mereka yang tak mampu membela diri dari kegelapan.",
+              "reason": "Lyra tersenyum lembut dan menyerahkan sebotol salep elder bercahaya untuk menangkal kutukan bayangan."
+            },
+            "two": {
+              "text": "Singkirkan dirimu dari jalanku, nenek sihir tua. Aku tak butuh teka-tekimu atau takhayulmu.",
+              "reason": "Lyra menghilang di balik tirai tebal. Angin dingin yang menggigilkan memadamkan lentera Anda di jalan."
+            },
+            "three": {
+              "text": "Setiap perjalanan berbahaya menuntut kehati-hatian. Maukah kau membagi rahasia kabut Silverwood?",
+              "reason": "Terkesan oleh kerendahan hati Anda, Lyra menandai jalur ley hutan yang aman pada peta Anda."
+            }
+          }
+        }
+      }
+    },
+    "pillars": {
+      "badge": "Arsitektur Agentik",
+      "titleBefore": "Empat Pilar ",
+      "titleHighlight": "Literal Storyboard",
+      "subtitle": "Dirancang dengan agen AI khusus dan subsistem prosedural untuk membangun pengalaman fantasi berbasis narasi yang dapat dimainkan tanpa henti.",
+      "engine1": {
+        "eyebrow": "Mesin 01",
+        "title": "Agen Pendongeng AI",
+        "description": "Didukung Google Gemini 3.7 Flash melalui OpenRouter. Merumuskan babak naratif kontekstual dan dialog karakter yang reaktif untuk setiap permukiman prosedural.",
+        "footer": "Keluaran Ketat Skema JSON"
+      },
+      "engine2": {
+        "eyebrow": "Mesin 02",
+        "title": "Agen Pelukis Adegan",
+        "description": "Mensintesis karya seni pemandangan khusus 16:9 secara dinamis untuk setiap babak cerita menggunakan Gemini 3.1 Flash Lite Image, menghadirkan pemandangan menakjubkan yang memudar masuk saat Anda membaca.",
+        "footer": "Pembuatan Waktu Nyata 16:9"
+      },
+      "engine3": {
+        "eyebrow": "Mesin 03",
+        "title": "Arbiter Sentimen",
+        "description": "Menganalisis nuansa semantik dan nada pemain. Belas kasih dan kesatriaan menggalang warga (+1 Sekutu), sementara ketamakan yang kejam menabur kecurigaan (+1 Musuh), menjaga tarik tambang yang dinamis.",
+        "footer": "Moralitas Tarik Tambang (+3 Menang)"
+      },
+      "engine4": {
+        "eyebrow": "Mesin 04",
+        "title": "Mesin Peta Prosedural",
+        "description": "Terintegrasi dengan Fantasy Map Generator. Menghitung jalur relatif koordinat dan tonggak kota sehingga kampanye dapat berkembang mulus di berbagai ukuran layar.",
+        "footer": "8–32 Rute Kota Dinamis"
+      }
+    },
+    "lore": {
+      "badge": "Babad Alam",
+      "titleBefore": "Legenda ",
+      "titleHighlight": "Eldoria",
+      "subtitle": "Kedamaian purba yang dijaga Mahkota Zamrud ilahi kini hancur. Penyihir Malakar telah mencuri relik itu ke Shadowmoor yang gersang. Empat juara legendaris berkuda maju — dan Anda mengikuti jejak mereka.",
+      "companions": {
+        "roderick": {
+          "name": "Sir Roderick",
+          "title": "Ksatria Paragon",
+          "role": "Pendekar Barisan Depan",
+          "bio": "Ksatria pertama pengawal kerajaan Eldoria. Kode kehormatannya yang tak tergoyahkan dan penguasaannya atas pedang mengilhami alam saat pengepungan Highspire.",
+          "quote": "Pedangku hanya menjawab keadilan dan Mahkota yang sejati.",
+          "trait": "+Keberanian & Kesatriaan"
+        },
+        "elysia": {
+          "name": "Elysia",
+          "title": "Pemanah Elf",
+          "role": "Pengintai Glade Berbisik",
+          "bio": "Penjaga hutan purba yang anak panahnya tak pernah meleset. Ia mampu membaca jejak di batu kuno dan merasakan sihir busuk Malakar di hembusan angin.",
+          "quote": "Pohon-pohon mengingat cahaya Mahkota. Kita akan memulihkannya.",
+          "trait": "+Kemahiran Alam & Persepsi"
+        },
+        "thrain": {
+          "name": "Thrain",
+          "title": "Kurcaci Besi",
+          "role": "Prajurit Berserker & Pandai Besi Ulung",
+          "bio": "Prajurit veteran dari Aula Deepcrag. Membawa kapak perang runik warisan leluhur dan ketabahan yang tak tergoyahkan, ia tak takut pada binatang maupun penyihir bayangan.",
+          "quote": "Biarlah Malakar bersembunyi dalam gelap! Kapakku berpijar cukup terang!",
+          "trait": "+Ketangguhan & Ketabahan"
+        },
+        "soraya": {
+          "name": "Soraya",
+          "title": "Arkanis Astral",
+          "role": "Cendekiawan Mantra Ley Kuno",
+          "bio": "Penenun cahaya celestial dan pelindung pemurnian. Pengetahuannya yang mendalam tentang glif terlarang menjadi kunci untuk menembus benteng gelap Malakar.",
+          "quote": "Sihir tidak kejam maupun baik; ia adalah kebenaran dari kehendak kita.",
+          "trait": "+Arkana & Pemurnian"
+        }
+      }
+    },
+    "embark": {
+      "badge": "Peluncur Permainan Interaktif",
+      "titleBefore": "Berangkatlah dalam ",
+      "titleHighlight": "Perjalanan Anda",
+      "subtitle": "Siapkan pengembara Anda, atur panjang rute melintasi Eldoria, dan berkudalah ke dalam cerita.",
+      "nameLabel": "Nama atau Gelar Pengembara",
+      "namePlaceholder": "mis. Aedan yang Adil, Lyanna dari Oakhaven",
+      "nameError": "Silakan masukkan nama untuk pengembara Anda.",
+      "companionLabel": "Pilih Arketipe Rekan Anda",
+      "routeLabel": "Kota dalam Rute (8–32)",
+      "routeOptions": {
+        "8": "8 Kota — Pertempuran Singkat (~5 menit)",
+        "12": "12 Kota — Misi Standar (~10 menit)",
+        "16": "16 Kota — Kampanye Diperluas (~15 menit)",
+        "24": "24 Kota — Pengembaraan Epik (~25 menit)",
+        "32": "32 Kota — Saga Alam Agung (~35 menit)"
+      },
+      "victoryTitle": "Syarat Kemenangan",
+      "victoryBody": "Capai keunggulan +{{margin}} Sekutu atas Musuh untuk memulihkan Mahkota Zamrud. Jika musuh unggul sebesar {{margin}}, alam akan jatuh.",
+      "offlineTitle": "Mainkan Luring atau Gratis:",
+      "offlineBody": "Anda siap bermain dengan cerita bawaan dan karya seni fantasi beresolusi tinggi! Untuk mengaktifkan penceritaan AI generatif langsung dan pelukisan adegan, tambahkan VITE_OPENROUTER_API_KEY ke .env.",
+      "submit": "Luncurkan Misi & Mulai Petualangan"
+    },
+    "howToPlay": {
+      "badge": "Siklus Permainan",
+      "titleBefore": "Cara Bermain ",
+      "titleHighlight": "Literal Storyboard",
+      "subtitle": "Petualangan berbasis giliran yang mulus, memadukan mekanisme papan klasik dengan penceritaan AI generatif.",
+      "steps": {
+        "one": {
+          "title": "Lempar Dadu & Jelajahi",
+          "body": "Lempar dadu (1–6) pada giliran Anda untuk memindahkan bidak rombongan dari kota ke kota melintasi peta fantasi yang dihasilkan secara prosedural."
+        },
+        "two": {
+          "title": "Bertemu NPC",
+          "body": "Masuk ke mode novel visual saat tiba. Penduduk berbagi lore setempat, desas-desus tentang Malakar, dan mengajukan pertanyaan moral."
+        },
+        "three": {
+          "title": "Bicaralah dengan Bijak",
+          "body": "Pilih jawaban Anda. Arbiter Sentimen AI menilai nada etis Anda — kata-kata yang mendukung memenangkan sekutu, kekejaman menciptakan musuh."
+        },
+        "four": {
+          "title": "Unggul 3 untuk Menang",
+          "body": "Pertahankan selisih +3 Sekutu untuk menggalang alam dan merebut kembali Mahkota Zamrud. Tertinggal sejauh 3 dan alam akan berpaling."
+        }
+      }
+    },
+    "tech": {
+      "badge": "Fondasi Teknologi Modern",
+      "titleBefore": "Dibangun dengan ",
+      "titleHighlight": "Teknologi",
+      "titleAfter": " Terkini",
+      "subtitle": "Arsitektur web berperforma tinggi yang dioptimalkan untuk inferensi cepat, kartografi responsif, dan penerapan awan yang skalabel.",
+      "stack": {
+        "react": {
+          "name": "React 19",
+          "role": "Kerangka UI"
+        },
+        "typescript": {
+          "name": "TypeScript",
+          "role": "Keamanan Tipe"
+        },
+        "vite": {
+          "name": "Vite 8",
+          "role": "Perkakas Build"
+        },
+        "tailwind": {
+          "name": "Tailwind CSS 4",
+          "role": "Sistem Desain"
+        },
+        "gemini": {
+          "name": "Gemini 3.7",
+          "role": "Model AI Cerita"
+        },
+        "openrouter": {
+          "name": "OpenRouter",
+          "role": "API Multi-Model"
+        },
+        "amplify": {
+          "name": "AWS Amplify",
+          "role": "Hosting Awan"
+        },
+        "mapGenerator": {
+          "name": "Map Generator",
+          "role": "Mesin Prosedural"
+        },
+        "nanoBanana": {
+          "name": "Nano Banana",
+          "role": "Sintesis Adegan"
+        },
+        "jsonSchema": {
+          "name": "JSON Schema",
+          "role": "AI Terstruktur"
+        },
+        "docker": {
+          "name": "Docker",
+          "role": "Terkontainerisasi"
+        },
+        "reactRouter": {
+          "name": "React Router 7",
+          "role": "Perutean Klien"
+        }
+      }
+    },
+    "faq": {
+      "badge": "Tanya & Jawab",
+      "titleBefore": "Pertanyaan yang Sering ",
+      "titleHighlight": "Diajukan",
+      "items": {
+        "what": {
+          "question": "Apa itu Literal Storyboard?",
+          "answer": "Literal Storyboard adalah Agen Game AI otonom dan RPG fantasi interaktif yang dibuat untuk AWS Game Builder Hackathon. Ia mengorkestrasi babak cerita dinamis, pembuatan adegan visual waktu nyata, kartografi prosedural, dan mekanisme diplomasi berbasis sentimen."
+        },
+        "how": {
+          "question": "Bagaimana cara kerja Agen Game AI & Mekanisme Sentimen?",
+          "answer": "Setiap kota yang Anda kunjungi pada rute prosedural menghasilkan babak naratif dan dilema moral baru yang didukung Google Gemini 3.7 Flash. Saat Anda menjawab, agen Arbiter Sentimen menilai nada semantik dan moralitas kata-kata Anda: jawaban yang mendukung, baik hati, dan berani memenangkan Sekutu (+1), sedangkan tanggapan yang bermusuhan atau sinis menciptakan Musuh (+1). Unggul 3 sekutu berarti memenangkan alam; tertinggal 3 sekutu membuat Eldoria berpaling."
+        },
+        "apiKey": {
+          "question": "Apakah saya perlu kunci API OpenRouter untuk bermain?",
+          "answer": "Tidak! Literal Storyboard sepenuhnya dapat dimainkan tanpa kunci API apa pun. Permainan secara otomatis beralih ke alur cerita fantasi tinggi yang dikurasi dan karya seni bawaan. Menambahkan kunci OpenRouter ke .env Anda membuka cerita generatif langsung tanpa batas dan latar adegan 16:9 yang dilukis secara dinamis."
+        },
+        "swapModels": {
+          "question": "Bisakah saya menukar model AI yang mendasarinya?",
+          "answer": "Bisa! Literal Storyboard memiliki arsitektur yang dapat dipasang-cabut melalui OpenRouter. Anda dapat mengarahkan pembuatan cerita, arbiter sentimen, dan pelukis adegan ke model mana pun di OpenRouter (seperti Claude Haiku 4.5, GPT-5.4-mini, atau Flux.2) cukup dengan memperbarui src/ai_handler/models.ts."
+        },
+        "tech": {
+          "question": "Teknologi apa yang menggerakkan proyek ini?",
+          "answer": "Proyek ini dibangun dengan React 19, TypeScript, Vite 8, Tailwind CSS v4, hosting AWS Amplify, API OpenRouter (Gemini 3.7 Flash & Gemini 3.1 Flash Lite Image), dan mesin prosedural Fantasy Map Generator."
+        }
+      }
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "Tentang Literal Storyboard — Mesin & Arsitektur AI",
+      "description": "Bagaimana Literal Storyboard memadukan dunia prosedural berbasis benih, mesin RPG deterministik, simpanan lokal yang persisten, dan agen naratif AI yang tervalidasi."
+    },
+    "eyebrow": "Tentang proyek",
+    "title": "Literal Storyboard",
+    "intro": "RPG dunia hidup bertenaga AI di mana setiap keputusan mengubah cerita. Proyek ini dimulai di AWS Game Builder Hackathon sebagai prototipe dadu-dan-dialog. Sejak itu ia berkembang menjadi RPG modular yang persisten: dunia prosedural, politik faksi, hubungan rekan, pertempuran berbasis giliran, dan mesin deterministik di bawah lapisan naratif AI.",
+    "productPrinciple": {
+      "title": "Prinsip produk",
+      "pillars": {
+        "possibilities": {
+          "title": "AI menciptakan kemungkinan",
+          "body": "Narrative Director menyusun konteks bertingkat, mengarahkan tugas sesuai peran, memvalidasi tanggapan terstruktur, dan menjaga prosa tetap konsisten dengan registri kanonik."
+        },
+        "engineDecides": {
+          "title": "Mesin yang memutuskan",
+          "body": "Efek yang diusulkan agen diperiksa terhadap item, misi, lokasi, faksi, dan batas numerik yang terdaftar. Efek yang tidak valid ditolak, bukan diterapkan secara diam-diam."
+        },
+        "worldPersists": {
+          "title": "Dunia tetap lestari",
+          "body": "Setiap tindakan yang berkonsekuensi adalah peristiwa mesin. Peristiwa memajukan misi, hubungan, faksi, dan babad, lalu menyimpan cuplikan berversi secara otomatis."
+        }
+      }
+    },
+    "whatYouCanDo": {
+      "title": "Apa yang dapat Anda lakukan",
+      "features": {
+        "worlds": {
+          "title": "Dunia hidup berbasis benih",
+          "body": "Wilayah, bioma, permukiman, jalan, faksi, NPC, toko, rahasia, dan misi dihasilkan dari benih yang dapat direproduksi dan divalidasi sebagai satu dunia yang terhubung."
+        },
+        "engine": {
+          "title": "Mesin deterministik",
+          "body": "Pemeriksaan d20, pertempuran, jarahan, ekonomi, kerajinan, kemajuan misi, dan akhir cerita diselesaikan oleh mesin. Prosa AI tidak dapat menulis ulang hasil lemparan."
+        },
+        "memory": {
+          "title": "Karakter dengan ingatan",
+          "body": "Setiap NPC penting melacak kepercayaan, kasih sayang, rasa hormat, kesetiaan, ketakutan, dan persaingan, plus ingatan yang diambil berdasarkan relevansi, kebaruan, dan kepentingan."
+        },
+        "factions": {
+          "title": "Simulasi faksi",
+          "body": "Faksi memperoleh dan kehilangan kekuatan, merebut wilayah, meningkatkan persaingan, menerbitkan kontrak, dan berganti pemimpin seiring berlalunya hari di dalam dunia."
+        },
+        "parties": {
+          "title": "Rombongan & kemajuan",
+          "body": "Rekrut rekan, kelola rombongan aktif dan daftar cadangan, belanjakan poin atribut dan keterampilan, buat perlengkapan, dan bertarung dalam pertempuran berbasis giliran."
+        },
+        "consequences": {
+          "title": "Konsekuensi yang persisten",
+          "body": "Babad dunia, kodeks hidup, jurnal misi, perubahan hubungan, catatan peta, dan berbagai akhir cerita menjaga sejarah kampanye tetap terbaca."
+        },
+        "persistence": {
+          "title": "Persistensi lokal-utama",
+          "body": "Cuplikan kampanye berversi, slot simpanan manual, cadangan otomatis, impor/ekspor, deteksi konflik, dan cache karya seni IndexedDB."
+        },
+        "offline": {
+          "title": "Dapat dimainkan tanpa AI",
+          "body": "Prosa bawaan, perjumpaan deterministik, seni luring, dan mesin aturan lengkap menjaga setiap kampanye tetap dapat dimainkan jika model atau kunci tidak tersedia."
+        }
+      }
+    },
+    "howATurnWorks": {
+      "title": "Cara kerja satu giliran",
+      "steps": {
+        "one": "Pemain mengambil tindakan yang tervalidasi: bepergian, berbicara, menyelidiki, bertarung, membuat, menggunakan item, atau mengejar misi.",
+        "two": "Mesin menyelesaikan pemeriksaan, biaya, efek, pertempuran, hubungan, dan kemajuan misi. Cuplikan simpanan diperbarui.",
+        "three": "Narrative Director membangun konteks segera, lokal, kampanye, historis, dan kanonik, lalu mengarahkan adegan ke peran model cerita, dialog, dunia, misi, atau ringkasan.",
+        "four": "Keluaran AI terstruktur divalidasi sesuai skema. ID pilihan harus cocok dengan opsi yang terdaftar di mesin; lore harus tetap dalam registri dunia; efek yang tidak valid dibuang.",
+        "five": "Prosa yang tervalidasi disajikan sementara hasil mekanis tetap persis seperti yang diputuskan mesin."
+      }
+    },
+    "technology": {
+      "title": "Teknologi",
+      "note": "Kampanye dan pengaturan tersimpan di localStorage; karya seni yang dihasilkan tersimpan di IndexedDB. Tidak ada akun atau backend awan yang diperlukan untuk permainan lokal. Permintaan AI berjalan langsung dari peramban ke OpenRouter saat kunci dikonfigurasi dan pembuatan AI diaktifkan."
+    },
+    "cartography": {
+      "title": "Kartografi & simulasi",
+      "body": "Geografi dunia dihasilkan secara deterministik dari sebuah benih. Perender menggambar peta bergaya perkamen dengan sapuan wilayah, gugusan medan, sungai, jalan, kabut perang, lapisan faksi, penanda misi, indikator bahaya, dan catatan pemain. Graf perjalanan divalidasi untuk simetri dan konektivitas. Faksi menyimulasikan giliran seiring berlalunya hari di dalam dunia, dan setiap perubahan wilayah atau politik dicatat dalam babad dunia."
+    },
+    "acknowledgements": {
+      "title": "Ucapan Terima Kasih",
+      "body": "Terima kasih kepada OpenRouter atas perutean model; keluarga model Google Gemini atas pembuatan teks dan gambar; komunitas AWS Game Builder Hackathon yang asli; serta ekosistem sumber terbuka React, Vite, Tailwind, Zustand, Vitest, dan Playwright. Dunia dan budaya fiksi dalam permainan ini adalah konten yang dihasilkan, bukan penggambaran tempat atau bangsa nyata."
+    },
+    "returnToHub": "Kembali ke Pusat Permainan",
+    "createCampaign": "Buat kampanye"
+  },
+  "legal": {
+    "meta": {
+      "privacyTitle": "Kebijakan Privasi — Literal Storyboard",
+      "privacyDescription": "Bagaimana Literal Storyboard menyimpan data kampanye secara lokal dan memproses permintaan AI melalui OpenRouter.",
+      "termsTitle": "Ketentuan Layanan — Literal Storyboard",
+      "termsDescription": "Ketentuan penggunaan Literal Storyboard, RPG fantasi berbantuan AI yang mengutamakan penyimpanan lokal."
+    },
+    "eyebrow": "Hukum",
+    "privacyTitle": "Kebijakan Privasi",
+    "termsTitle": "Ketentuan Layanan",
+    "lastUpdated": "Terakhir diperbarui: {{date}}",
+    "tabs": {
+      "privacy": "Kebijakan Privasi",
+      "terms": "Ketentuan Layanan"
+    },
+    "privacy": {
+      "s1": {
+        "title": "1. Data kampanye yang mengutamakan penyimpanan lokal",
+        "p1": "Literal Storyboard adalah permainan peramban yang mengutamakan penyimpanan lokal. Kampanye, karakter, misi, hubungan, keadaan dunia, pengaturan, slot simpanan, dan cadangan tersimpan di localStorage peramban Anda. Karya seni yang dihasilkan tersimpan di IndexedDB. Tidak ada akun yang dibuat, dan aplikasi tidak mengunggah kampanye Anda ke server yang dioperasikan oleh proyek ini.",
+        "p2": "Karena simpanan bersifat lokal, menghapus data situs, menggunakan jendela privat, berganti peramban, atau berganti perangkat tidak akan membawa kampanye Anda. Gunakan fitur ekspor di Kampanye Saya untuk menyimpan cadangan portabel."
+      },
+      "s2": {
+        "title": "2. Pemrosesan AI melalui OpenRouter",
+        "p1": "Saat pembuatan AI diaktifkan dan kunci OpenRouter dikonfigurasi, aplikasi mengirim konteks adegan yang ringkas ke OpenRouter. Bergantung pada tugasnya, konteks itu dapat mencakup tindakan atau baris teks bebas yang dipilih pemain, lokasi dan fakta dunia saat ini, profil dan ingatan NPC yang relevan, teks misi aktif, entri babad terbaru, dan batasan konten Anda. Konteks tersebut tidak mencakup identitas akun, karena memang tidak ada.",
+        "p2": "Prompt gambar juga dikirim ke OpenRouter untuk latar adegan dan potret saat pembuatan karya seni diaktifkan. OpenRouter mengarahkan permintaan ke penyedia model yang dipilih; kebijakan penyimpanan dan pelatihan penyedia tersebut diatur oleh ketentuan mereka sendiri. Tinjau:",
+        "links": {
+          "privacy": "Kebijakan Privasi OpenRouter →",
+          "terms": "Ketentuan Layanan OpenRouter →"
+        },
+        "p3": "Anda dapat menonaktifkan AI naratif atau pembuatan karya seni di Pengaturan, atau per kampanye saat pembuatan. Dengan AI dinonaktifkan, permainan menggunakan konten mesin bawaan dan tidak membuat permintaan OpenRouter."
+      },
+      "s3": {
+        "title": "3. Kendali dan retensi Anda",
+        "p1": "Anda mengendalikan data lokal melalui pengelola kampanye: ganti nama, duplikasi, ekspor, arsipkan, hapus kampanye, muat atau hapus slot simpanan, dan timpa versi yang berkonflik. Menghapus kampanye akan menghapus cuplikan utama, slot, dan cadangan otomatisnya dari peramban ini. Menghapus data situs akan menghapus pengaturan dan karya seni yang di-cache.",
+        "p2": "Aplikasi tidak menyimpan salinan sisi server dan tidak dapat memulihkan kampanye yang Anda hapus secara lokal. Ekspor adalah satu-satunya cara yang didukung untuk memindahkan kampanye antar peramban atau perangkat."
+      },
+      "s4": {
+        "title": "4. Sumber daya pihak ketiga",
+        "p1": "Penerapan ini memuat font dari Google Fonts dan mungkin menyertakan skrip periklanan pihak ketiga (misalnya Google AdSense atau Infolinks). Layanan tersebut dapat menerima alamat IP, informasi perangkat dan peramban, serta cookie atau pengenal serupa sesuai kebijakan privasi mereka sendiri. Anda dapat memblokirnya dengan ekstensi peramban atau pemblokir konten; permainan itu sendiri tidak bergantung pada skrip periklanan untuk berjalan."
+      },
+      "s5": {
+        "title": "5. Anak-anak dan konten sensitif",
+        "p1": "Permainan ini adalah pengalaman fantasi fiksi yang ditujukan untuk khalayak umum. Konten AI dibatasi oleh batasan konten Anda, tetapi teks yang dihasilkan tetap bisa tak terduga atau tidak akurat. Pengawasan orang tua dianjurkan untuk pemain yang lebih muda. Jangan kirimkan informasi pribadi, sensitif, atau rahasia di kolom teks bebas, karena teks itu dapat dikirim ke penyedia AI saat AI diaktifkan."
+      },
+      "s6": {
+        "title": "6. Kontak",
+        "p1": "Pertanyaan tentang kebijakan ini atau penerapan ini dapat dikirim ke nevatalapp@gmail.com."
+      }
+    },
+    "terms": {
+      "s1": {
+        "title": "1. Penerimaan",
+        "p1": "Dengan menggunakan Literal Storyboard, Anda menyetujui Ketentuan Layanan ini. Jika Anda tidak setuju, hentikan penggunaan aplikasi."
+      },
+      "s2": {
+        "title": "2. Layanan",
+        "p1": "Literal Storyboard adalah permainan peran fantasi edukatif yang mengutamakan penyimpanan lokal. Mesin permainan deterministik mengendalikan aturan, pemeriksaan, pertempuran, ekonomi, misi, hubungan, dan akhir cerita. Model AI dapat menghasilkan prosa naratif, dialog, lore, usulan misi, dan karya seni. Keluaran AI adalah fiksi dan bisa saja salah, tidak konsisten, atau mengejutkan; ia bukan nasihat, informasi faktual, atau janji tentang keadaan permainan."
+      },
+      "s3": {
+        "title": "3. Penggunaan yang dapat diterima",
+        "p1": "Anda setuju untuk tidak menggunakan aplikasi guna mengirimkan konten yang melanggar hukum, kasar, melecehkan, atau berbahaya; mencoba mengekstrak kredensial atau data pribadi; menyalahgunakan endpoint AI; atau mengganggu akses pengguna lain. Jika Anda menyediakan kunci API OpenRouter, Anda bertanggung jawab atas keamanannya, batas pengeluarannya, dan kepatuhannya terhadap ketentuan OpenRouter."
+      },
+      "s4": {
+        "title": "4. Simpanan, cadangan, dan ketersediaan",
+        "p1": "Kampanye tersimpan di peramban Anda. Anda bertanggung jawab untuk mengekspor cadangan yang Anda pedulikan. Proyek ini tidak menjamin bahwa localStorage, IndexedDB, pembaruan peramban, atau perubahan penerapan akan mempertahankan data lokal. Migrasi simpanan dan cadangan disediakan sebagai perlindungan upaya terbaik, bukan layanan pemulihan data."
+      },
+      "s5": {
+        "title": "5. Penyedia AI",
+        "p1": "Fitur berbantuan AI juga tunduk pada Ketentuan Layanan OpenRouter. Ketersediaan model, harga, dan perilaku dapat berubah secara independen dari proyek ini. Saat model tidak tersedia, permainan beralih ke konten bawaan dan tetap dapat dimainkan."
+      },
+      "s6": {
+        "title": "6. Penafian dan pembatasan",
+        "p1": "Aplikasi disediakan \"SEBAGAIMANA ADANYA\" dan \"SEBAGAIMANA TERSEDIA\" di bawah Lisensi MIT, tanpa jaminan apa pun. Sejauh diizinkan oleh hukum, para pemelihara proyek tidak bertanggung jawab atas data kampanye yang hilang, permainan yang terputus, konten yang dihasilkan model, kegagalan layanan pihak ketiga, atau kerugian tidak langsung maupun konsekuensial apa pun yang timbul dari penggunaan aplikasi."
+      },
+      "s7": {
+        "title": "7. Kekayaan intelektual",
+        "p1": "Kode sumber aplikasi tersedia di bawah Lisensi MIT. Dunia, karakter, dan konten fiksi yang dihasilkan dalam sebuah kampanye adalah milik pengalaman yang Anda ciptakan dengan alat ini. Pustaka pihak ketiga, font, skrip periklanan, dan model AI tetap tunduk pada lisensi dan ketentuan mereka sendiri."
+      },
+      "s8": {
+        "title": "8. Perubahan dan kontak",
+        "p1": "Ketentuan ini dapat diperbarui seiring berkembangnya permainan; versi terbaru ditampilkan di halaman ini. Pertanyaan dapat dikirim ke nevatalapp@gmail.com."
+      }
+    },
+    "backToHub": "← Kembali ke Pusat Permainan",
+    "footerNote": "Literal Storyboard · RPG fantasi lokal-utama"
+  },
+  "hub": {
+    "meta": {
+      "title": "Literal Storyboard — RPG Dunia Hidup Bertenaga AI",
+      "description": "Buat karakter, hasilkan dunia, dan mainkan RPG fantasi persisten di mana mesin deterministik mengendalikan aturan dan AI menghidupkan dunia."
+    },
+    "hero": {
+      "badge": "✦ RPG dunia hidup bertenaga AI",
+      "titleBefore": "Alam ini ",
+      "titleHighlight": "sudah berubah.",
+      "body": "Literal Storyboard adalah RPG fantasi persisten di mana setiap keputusan meninggalkan jejak. Hasilkan dunia, bangun karakter, rekrut rekan, jalani politik faksi, dan hiduplah dengan konsekuensinya. AI menciptakan kemungkinan; mesin permainan menentukan apa yang sebenarnya terjadi.",
+      "continue": "▶ Lanjutkan Petualangan",
+      "begin": "✦ Mulai Kampanye Baru",
+      "myCampaigns": "Kampanye Saya",
+      "creator": "Pembuat Petualangan",
+      "badges": {
+        "checks": "🎲 Pemeriksaan deterministik",
+        "memory": "🧠 Ingatan NPC persisten",
+        "saves": "💾 Simpanan lokal-utama",
+        "models": "🌐 Model OpenRouter"
+      },
+      "card": {
+        "inProgress": "Kampanye sedang berlangsung",
+        "noCampaign": "Belum ada kampanye",
+        "chapter": "Bab",
+        "level": "Level",
+        "location": "Lokasi",
+        "playtime": "Waktu Bermain",
+        "activeLeads": "Petunjuk aktif",
+        "lastPlayed": "Terakhir dimainkan {{date}}",
+        "resume": "Lanjutkan",
+        "manage": "Kelola",
+        "firstWorld": "Dunia pertama Anda menanti.",
+        "firstWorldBody": "Pilih templat, hasilkan wilayah, pilih latar belakang dan kelas, lalu temui rekan pertama Anda. Prosesnya sekitar satu menit.",
+        "createCampaign": "Buat kampanye",
+        "tonightsWorld": "Dunia malam ini",
+        "notGenerated": "Alam yang belum dihasilkan"
+      }
+    },
+    "section": {
+      "title": "Pusat Permainan",
+      "subtitle": "Semua yang Anda butuhkan untuk memulai, melanjutkan, atau membangun petualangan dunia hidup.",
+      "signedIn": "Masuk secara lokal sebagai {{name}}"
+    },
+    "actions": {
+      "new": {
+        "title": "Kampanye Baru",
+        "body": "Hasilkan dunia dan buat karakter dari templat pilihan.",
+        "cta": "Buat →"
+      },
+      "campaigns": {
+        "title": "Kampanye Saya",
+        "body": "Muat, ganti nama, duplikasi, ekspor, arsipkan, atau hapus dunia tersimpan.",
+        "cta": "Kelola →"
+      },
+      "creator": {
+        "title": "Pembuat Petualangan",
+        "body": "Tentukan premis, lore, batasan, dan titik awal Anda sendiri.",
+        "cta": "Bangun →"
+      },
+      "codex": {
+        "title": "Kodeks Hidup",
+        "body": "Baca penemuan, faksi, makhluk, dan lore dari kampanye terbaru.",
+        "bodyEmpty": "Muat kampanye untuk membaca kodeksnya yang terungkap secara bertahap.",
+        "cta": "Buka →"
+      },
+      "achievements": {
+        "title": "Pencapaian",
+        "body": "Lacak penemuan, hubungan, pertempuran, dan akhir kampanye.",
+        "cta": "Lihat →"
+      }
+    },
+    "recent": {
+      "title": "Petualangan terkini",
+      "subtitle": "Kampanye yang terakhir Anda mainkan, yang terbaru lebih dahulu.",
+      "viewAll": "Lihat semua →",
+      "leads": "{{count}} petunjuk",
+      "meta": "{{world}} · Bab {{chapter}} · Level {{level}}",
+      "withCompanions": " · bersama {{names}}",
+      "continue": "Lanjutkan"
+    },
+    "pillars": {
+      "title": "Bukan cerita yang Anda tonton. Dunia yang Anda ubah.",
+      "world": {
+        "title": "Dunia yang hidup",
+        "body": "Faksi merebut wilayah, jalan menjadi berbahaya, dan permukiman mengingat apa yang Anda lakukan. Setiap perubahan dicatat dan dipertahankan."
+      },
+      "memory": {
+        "title": "Karakter dengan ingatan",
+        "body": "NPC menyimpan hubungan enam dimensi — kepercayaan, kasih sayang, rasa hormat, kesetiaan, ketakutan, dan persaingan — serta mengingat hal yang penting."
+      },
+      "engine": {
+        "title": "Mesin yang memutuskan",
+        "body": "Pemeriksaan keterampilan, pertempuran, jarahan, dan hasil misi bersifat deterministik. AI menulis adegan; ia tidak dapat menulis ulang aturannya."
+      },
+      "persistence": {
+        "title": "Cerita yang tetap lestari",
+        "body": "Kampanye menyimpan otomatis ke cuplikan lokal berversi. Tutup tab dan lanjutkan tepat di tempat Anda berhenti."
+      }
+    },
+    "closing": {
+      "title": "Mesin adalah wasit. AI adalah pendongeng.",
+      "body": "Setiap pemeriksaan menggunakan d20 berbasis benih ditambah pengubah atribut dan keterampilan Anda. Agen AI menangani prosa adegan, dialog, lore, dan saran misi — semuanya divalidasi terhadap registri kampanye sebelum apa pun dapat menyentuh keadaan permainan. Jika model mati, permainan tetap berjalan.",
+      "start": "Mulai kampanye",
+      "aiAccessibility": "AI & aksesibilitas"
+    }
+  },
+  "game": {
+    "world": "Dunia",
+    "story": "Cerita",
+    "character": "Karakter",
+    "party": "Rombongan",
+    "quests": "Misi",
+    "inventory": "Inventaris",
+    "journal": "Jurnal",
+    "codex": "Kodeks",
+    "map": "Peta",
+    "combat": "Pertempuran",
+    "notFoundTitle": "Jalan ini tidak ada di peta.",
+    "notFoundBody": "Halaman yang Anda cari tidak ada, atau tautan kampanye tidak lengkap.",
+    "backToHub": "Kembali ke Pusat Permainan"
+  },
+  "notFound": {
+    "title": "Jalan ini tidak ada di peta.",
+    "body": "Halaman yang Anda cari tidak ada, atau tautan kampanye tidak lengkap.",
+    "back": "Kembali ke Pusat Permainan"
+  }
+}

@@ -1,0 +1,711 @@
+{
+  "common": {
+    "brand": "Literal Storyboard",
+    "brandTagline": "RPG de mundo vivo impulsado por IA",
+    "gameAgent": "Agente de juego con IA",
+    "livingWorldRpg": "RPG de mundo vivo",
+    "loading": "Cargando…",
+    "close": "Cerrar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "continue": "Continuar",
+    "create": "Crear",
+    "manage": "Gestionar",
+    "open": "Abrir",
+    "view": "Ver",
+    "resume": "Reanudar",
+    "selected": "Seleccionado",
+    "back": "Volver",
+    "backToTop": "Volver arriba",
+    "returnToHub": "Volver al Centro de Juego",
+    "privacyPolicy": "Política de Privacidad",
+    "termsOfService": "Términos del Servicio",
+    "about": "Acerca de",
+    "profile": "Perfil",
+    "achievements": "Logros",
+    "settings": "Ajustes",
+    "level": "Nivel",
+    "chapter": "Capítulo",
+    "location": "Ubicación",
+    "playtime": "Tiempo de juego",
+    "days": "Días",
+    "allies": "Aliados",
+    "enemies": "Enemigos",
+    "companion": "Compañero",
+    "lastUpdated": "Última actualización",
+    "startQuest": "Iniciar misión",
+    "playQuest": "Jugar misión",
+    "mainMenu": "Menú principal",
+    "returnToRealm": "Volver a la vista general del reino",
+    "noCampaign": "Aún no hay campaña",
+    "campaignInProgress": "Campaña en curso",
+    "signedInAs": "Sesión local iniciada como {{name}}",
+    "continueAdventure": "Continuar aventura",
+    "beginCampaign": "Comenzar una nueva campaña",
+    "myCampaigns": "Mis campañas",
+    "adventureCreator": "Creador de aventuras",
+    "newCampaign": "Nueva campaña",
+    "gameHub": "Centro de Juego"
+  },
+  "nav": {
+    "aiAgents": "Agentes de IA",
+    "simulator": "Simulador",
+    "lore": "Trasfondo",
+    "howToPlay": "Cómo jugar",
+    "about": "Acerca de",
+    "playQuest": "Jugar misión",
+    "hub": "Centro",
+    "campaigns": "Campañas",
+    "new": "Nueva",
+    "creator": "Creador",
+    "settings": "Ajustes",
+    "achievements": "Logros",
+    "profile": "Perfil",
+    "mainNavigation": "Navegación principal",
+    "footerNavigation": "Navegación del pie de página",
+    "mobileNavigation": "Navegación móvil"
+  },
+  "footer": {
+    "tagline": "Un innovador RPG de agente de juego con IA que combina la narración de OpenRouter y Google Gemini 3.7 Flash, el análisis de sentimiento en tiempo real y la generación procedural de mapas fantásticos.",
+    "hackathon": "Creado para el AWS Game Builder Hackathon.",
+    "quickNavigation": "Navegación rápida",
+    "startQuest": "Iniciar misión",
+    "agentSandbox": "Entorno de pruebas de agentes de IA",
+    "agentArchitecture": "Arquitectura de agentes",
+    "eldoriaLore": "Trasfondo de Eldoria",
+    "aboutProject": "Acerca del proyecto",
+    "resources": "Código abierto y APIs",
+    "githubRepo": "Repositorio de GitHub",
+    "openrouter": "OpenRouter AI",
+    "awsAmplify": "AWS Amplify",
+    "copyright": "© {{year}} Equipo de Literal Storyboard. Distribuido bajo la Licencia MIT. · Política de Privacidad · Términos del Servicio · Este proyecto se encuentra bajo nevatal.id con fines educativos.",
+    "kingdom": "Reino de Eldoria",
+    "backToTop": "Volver arriba ↑",
+    "educational": "Literal Storyboard · un experimento narrativo educativo con IA de Nevatal.",
+    "disclaimer": "Este es un juego ficticio y educativo. El contenido generado por IA es revisado por el motor de juego determinista; las campañas y partidas guardadas se almacenan localmente en su navegador. No se requiere cuenta ni sincronización en la nube."
+  },
+  "landing": {
+    "meta": {
+      "title": "Literal Storyboard — Agente de juego fantástico con IA y RPG narrativo interactivo",
+      "description": "Viva una narración autónoma con IA en Eldoria. Agentes de juego dinámicos impulsados por Gemini generan momentos narrativos, pintan escenarios vivos y juzgan la moral del jugador mediante mecánicas de sentimiento del tono."
+    },
+    "hero": {
+      "badge": "AWS Game Builder Hackathon",
+      "poweredBy": "Impulsado por Gemini 3.7 Flash y OpenRouter",
+      "titleLine1": "LITERAL",
+      "titleLine2": "STORYBOARD",
+      "subtitle": "Adéntrese en Eldoria, un reino vivo donde agentes de IA autónomos tejen momentos narrativos reactivos, pintan paisajes generados dinámicamente y sopesan el tono moral de sus palabras para coronar héroes o forjar enemigos.",
+      "pillars": {
+        "storyBeats": "Momentos narrativos con IA",
+        "storyBeatsModel": "Gemini 3.7 Flash",
+        "scenePainter": "Pintor de escenas",
+        "scenePainterModel": "Nano Banana 2",
+        "sentimentArbiter": "Árbitro de sentimiento",
+        "sentimentArbiterModel": "Aliados vs. Enemigos"
+      },
+      "ctaEmbark": "Emprenda la misión",
+      "ctaSimulator": "Probar el simulador de agentes",
+      "ctaLore": "Explorar el trasfondo ↓",
+      "statusLive": "Motor de IA activo (OpenRouter conectado)",
+      "statusOffline": "Modo jugable instantáneo listo (motor de alta fantasía sin conexión)",
+      "preview": {
+        "agentLabel": "Agente del Reino de Eldoria v1.0",
+        "liveSimulator": "Simulador en vivo",
+        "cityBadge": "📍 Ciudad de Oakhaven",
+        "npcBadge": "PNJ: Capitán de la Guardia",
+        "playerToken": "Su viajero",
+        "leadingBy": "Ventaja de +{{margin}} aliados",
+        "quote": "\"Hable claro, viajero. Los agentes de Malakar acechan tras cada sombra en este puerto.\"",
+        "tugOfWar": "Tira y afloja (+{{margin}} para ganar)",
+        "arbiterQuote": "Árbitro de sentimiento con IA: «Sus palabras mostraron reverencia por las leyes de Eldoria.»"
+      },
+      "metrics": {
+        "cartographyValue": "100%",
+        "cartographyLabel": "Cartografía procedural",
+        "storyEngineValue": "Gemini 3.7",
+        "storyEngineLabel": "Motor narrativo Flash",
+        "sentimentValue": "< 500 ms",
+        "sentimentLabel": "Análisis de sentimiento",
+        "setupValue": "Cero configuración",
+        "setupLabel": "Gratis sin conexión y en línea"
+      }
+    },
+    "simulator": {
+      "badge": "Entorno de pruebas de agentes en vivo",
+      "titleBefore": "Experimente el ",
+      "titleHighlight": "Agente de Juego con IA",
+      "subtitle": "Pruebe un intercambio de diálogo con un habitante de Eldoria a continuación. Elija sus palabras con cuidado: nuestro Árbitro de Sentimiento con IA evalúa la moralidad y el tono de su respuesta en tiempo real.",
+      "encounterWith": "Encuentro con {{npc}}",
+      "asks": "{{npc}} pregunta:",
+      "selectResponse": "Seleccione su respuesta:",
+      "allyGained": "🤝 ALIADO OBTENIDO (+1)",
+      "enemyCreated": "⚔️ ENEMIGO CREADO (+1)",
+      "verdict": "Veredicto de sentimiento con IA",
+      "scenarios": {
+        "dareth": {
+          "npc": "Dareth",
+          "location": "Taberna de Rivergate",
+          "role": "Posadero",
+          "beat": "Dareth limpia con un trapo una barra de roble marcada por cicatrices mientras usted entra, resguardándose del crepúsculo. Los murmullos cesan entre los guardias que beben.",
+          "question": "Dicen que los caballeros del rey Alden huyeron de la fortaleza con el rabo entre las piernas. ¿Por qué deberíamos arriesgar nuestra cosecha por un trono vacío?",
+          "options": {
+            "one": {
+              "text": "El rey no ha abandonado Eldoria; cuatro campeones marchan sobre Shadowmoor mientras hablamos para recuperar lo que fue robado.",
+              "reason": "Los ojos de Dareth se iluminan con renovada esperanza. Desliza una jarra sobre la mesa y jura la lealtad de su aldea."
+            },
+            "two": {
+              "text": "Quédese con sus escasos granos si es necesario, cobarde. Cuando lleguen los espectros de Malakar, su oro no lo salvará.",
+              "reason": "Dareth frunce el ceño con dureza y señala la puerta. Los parroquianos le dan la espalda con amarga ira."
+            },
+            "three": {
+              "text": "Solo pido paso y cobijo. Cualquiera sea el destino de la corona, su hospitalidad será recordada.",
+              "reason": "Dareth asiente con cautela, agradeciendo su calma y respeto. Comparte susurros sobre un paso oculto en la montaña."
+            }
+          }
+        },
+        "valen": {
+          "npc": "Capitán Valen",
+          "location": "Fortaleza Ironclad",
+          "role": "Comandante de la guarnición",
+          "beat": "Las antorchas de hierro iluminan la sala alta. Valen está de pie sobre un mapa de guerra tachonado de marcadores de hierro negro.",
+          "question": "Sostenemos el paso occidental, pero mis hombres se cansan de las falsas alarmas. ¿Qué prueba tiene de que el hechicero avanza hacia nuestras puertas?",
+          "options": {
+            "one": {
+              "text": "La corrupción de Shadowmoor ya está envenenando los pozos del este. Permanezca a nuestro lado, capitán, y juntos quebraremos su vanguardia.",
+              "reason": "Valen golpea la mesa con el puño, convencido. Promete cincuenta jinetes pesados a su causa."
+            },
+            "two": {
+              "text": "Si sus hombres tiemblan ante las sombras, quizá Eldoria necesite soldados de verdad custodiando sus fronteras.",
+              "reason": "La mandíbula de Valen se tensa. Ordena a sus guardias que lo escolten fuera de las murallas bajo la lluvia fría."
+            },
+            "three": {
+              "text": "No traigo un ejército, solo la verdad: cada hora que tardamos, la Corona Esmeralda alimenta el oscuro ritual de Malakar.",
+              "reason": "Valen escucha con atención y le ofrece a su mejor explorador para guiarlo por los peligrosos riscos."
+            }
+          }
+        },
+        "lyra": {
+          "npc": "Lyra la Herborista",
+          "location": "Puesto de Silverwood",
+          "role": "Mística del bosque",
+          "beat": "Cestas de belladona seca y helecho plateado cuelgan de los aleros bajos de madera. Lyra atiende un caldero de latón que hierve a fuego lento.",
+          "question": "Viajero, el camino que se extiende ante usted está plagado de niebla maldita. Muchos que buscan gloria solo dejan sus huesos atrás.",
+          "options": {
+            "one": {
+              "text": "No buscamos gloria, sino paz para quienes no pueden defenderse de la oscuridad.",
+              "reason": "Lyra sonríe con suavidad y le entrega un frasco de bálsamo de saúco luminoso para ahuyentar las maldiciones de las sombras."
+            },
+            "two": {
+              "text": "Apártese de mi camino, vieja bruja. No necesito sus acertijos ni sus supersticiones.",
+              "reason": "Lyra desaparece tras unas cortinas pesadas. Una corriente helada apaga su linterna en la calle."
+            },
+            "three": {
+              "text": "Todo viaje peligroso exige prudencia. ¿Compartirá los secretos de la niebla de Silverwood?",
+              "reason": "Impresionada por su humildad, Lyra marca en su mapa las líneas ley seguras del bosque."
+            }
+          }
+        }
+      }
+    },
+    "pillars": {
+      "badge": "Arquitectura agéntica",
+      "titleBefore": "Los cuatro pilares de ",
+      "titleHighlight": "Literal Storyboard",
+      "subtitle": "Diseñado con agentes de IA especializados y subsistemas procedurales para crear una experiencia de fantasía narrativa infinitamente rejugable.",
+      "engine1": {
+        "eyebrow": "Motor 01",
+        "title": "Agente narrador con IA",
+        "description": "Impulsado por Google Gemini 3.7 Flash a través de OpenRouter. Formula momentos narrativos contextuales y diálogos reactivos de personajes para cada asentamiento procedural.",
+        "footer": "Salidas estrictas con JSON Schema"
+      },
+      "engine2": {
+        "eyebrow": "Motor 02",
+        "title": "Agente pintor de escenas",
+        "description": "Sintetiza ilustraciones escénicas personalizadas en 16:9 de forma dinámica para cada momento narrativo mediante Gemini 3.1 Flash Lite Image, creando vistas impresionantes que aparecen mientras usted lee.",
+        "footer": "Generación en tiempo real en 16:9"
+      },
+      "engine3": {
+        "eyebrow": "Motor 03",
+        "title": "Árbitro de sentimiento",
+        "description": "Analiza los matices semánticos y el tono del jugador. La compasión y la caballerosidad reúnen al pueblo (+1 aliado), mientras que la codicia despiadada siembra desconfianza (+1 enemigo), manteniendo un tira y afloja dinámico.",
+        "footer": "Moral de tira y afloja (+3 para ganar)"
+      },
+      "engine4": {
+        "eyebrow": "Motor 04",
+        "title": "Motor de mapas procedural",
+        "description": "Integrado con el Generador de Mapas Fantásticos. Calcula rutas relativas a coordenadas e hitos de ciudades para que las campañas escalen sin problemas en cualquier tamaño de pantalla.",
+        "footer": "8–32 rutas urbanas dinámicas"
+      }
+    },
+    "lore": {
+      "badge": "Crónicas del Reino",
+      "titleBefore": "La leyenda de ",
+      "titleHighlight": "Eldoria",
+      "subtitle": "La antigua paz sostenida por la divina Corona Esmeralda yace destrozada. El hechicero Malakar ha robado la reliquia y la ha llevado al arrasado Shadowmoor. Cuatro campeones legendarios cabalgan —y usted sigue sus pasos.",
+      "companions": {
+        "roderick": {
+          "name": "Sir Roderick",
+          "title": "El caballero ejemplar",
+          "role": "Espadachín de la vanguardia",
+          "bio": "Primer caballero de la guardia real de Eldoria. Su inquebrantable código de honor y su dominio de la espada inspiraron al reino durante el asedio de Highspire.",
+          "quote": "Mi espada solo responde a la justicia y a la verdadera Corona.",
+          "trait": "+Valor y caballerosidad"
+        },
+        "elysia": {
+          "name": "Elysia",
+          "title": "La arquera élfica",
+          "role": "Exploradora del Claro Susurrante",
+          "bio": "Guardiana de los bosques antiguos cuyas flechas nunca yerran. Puede leer rastros sobre piedra ancestral y percibe la vil hechicería de Malakar en el viento.",
+          "quote": "Los árboles recuerdan la luz de la Corona. La restauraremos.",
+          "trait": "+Supervivencia y percepción"
+        },
+        "thrain": {
+          "name": "Thrain",
+          "title": "El enano de hierro",
+          "role": "Berserker y maestro herrero",
+          "bio": "Veterano guerrero de las Salas de Deepcrag. Porta un hacha de guerra rúnica ancestral y una tenacidad indomable; no teme a bestia ni a hechicero de las sombras.",
+          "quote": "¡Que Malakar se esconda en la oscuridad! ¡Mi hacha brilla lo suficiente!",
+          "trait": "+Tenacidad y fortaleza"
+        },
+        "soraya": {
+          "name": "Soraya",
+          "title": "La arcanista astral",
+          "role": "Erudita de antiguos hechizos ley",
+          "bio": "Tejedora de luz celestial y defensas de purificación. Su profundo conocimiento de glifos prohibidos es la clave para penetrar la fortaleza oscura de Malakar.",
+          "quote": "La magia no es cruel ni bondadosa; es la verdad de nuestra voluntad.",
+          "trait": "+Arcana y purificación"
+        }
+      }
+    },
+    "embark": {
+      "badge": "Lanzador de juego interactivo",
+      "titleBefore": "Emprenda su ",
+      "titleHighlight": "viaje",
+      "subtitle": "Prepare a su viajero, configure la longitud de la ruta por Eldoria y cabalgue hacia la historia.",
+      "nameLabel": "Nombre o título del viajero",
+      "namePlaceholder": "p. ej., Aedan el Justo, Lyanna de Oakhaven",
+      "nameError": "Introduzca un nombre para su viajero.",
+      "companionLabel": "Seleccione el arquetipo de su compañero",
+      "routeLabel": "Ciudades en la ruta (8–32)",
+      "routeOptions": {
+        "8": "8 ciudades — Escaramuza rápida (~5 min)",
+        "12": "12 ciudades — Misión estándar (~10 min)",
+        "16": "16 ciudades — Campaña extendida (~15 min)",
+        "24": "24 ciudades — Odisea épica (~25 min)",
+        "32": "32 ciudades — Gran saga del reino (~35 min)"
+      },
+      "victoryTitle": "Condición de victoria",
+      "victoryBody": "Alcance +{{margin}} aliados de ventaja sobre los enemigos para restaurar la Corona Esmeralda. Si los enemigos lideran por {{margin}}, el reino cae.",
+      "offlineTitle": "Juegue sin conexión o gratis:",
+      "offlineBody": "¡Está listo para jugar con historias incluidas e ilustraciones de fantasía en alta definición! Para habilitar la narración generativa en vivo y el pintado de escenas, agregue una VITE_OPENROUTER_API_KEY a .env.",
+      "submit": "Lanzar misión y comenzar aventura"
+    },
+    "howToPlay": {
+      "badge": "Bucle de juego",
+      "titleBefore": "Cómo jugar a ",
+      "titleHighlight": "Literal Storyboard",
+      "subtitle": "Una aventura por turnos sin fricciones que combina mecánicas clásicas de tablero con narración generativa por IA.",
+      "steps": {
+        "one": {
+          "title": "Tire y avance",
+          "body": "Tire los dados (1–6) en su turno para mover la ficha de su grupo ciudad por ciudad por el mapa fantástico generado proceduralmente."
+        },
+        "two": {
+          "title": "Encuentre PNJ",
+          "body": "Al llegar, entre en el modo novela visual. Los habitantes comparten el trasfondo local, rumores sobre Malakar y plantean cuestiones morales."
+        },
+        "three": {
+          "title": "Hable con sabiduría",
+          "body": "Elija su respuesta. El Árbitro de Sentimiento con IA evalúa su tono ético: las palabras de apoyo ganan aliados y la crueldad crea enemigos."
+        },
+        "four": {
+          "title": "Lidere por 3 para ganar",
+          "body": "Mantenga un margen de +3 aliados para unir al reino y recuperar la Corona Esmeralda. Si queda 3 por detrás, el reino le dará la espalda."
+        }
+      }
+    },
+    "tech": {
+      "badge": "Base tecnológica moderna",
+      "titleBefore": "Creado con ",
+      "titleHighlight": "lo último",
+      "titleAfter": " en tecnología",
+      "subtitle": "Una arquitectura web de alto rendimiento optimizada para inferencia rápida, cartografía adaptable y despliegue en la nube escalable.",
+      "stack": {
+        "react": {
+          "name": "React 19",
+          "role": "Framework de interfaz"
+        },
+        "typescript": {
+          "name": "TypeScript",
+          "role": "Seguridad de tipos"
+        },
+        "vite": {
+          "name": "Vite 8",
+          "role": "Herramientas de compilación"
+        },
+        "tailwind": {
+          "name": "Tailwind CSS 4",
+          "role": "Sistema de diseño"
+        },
+        "gemini": {
+          "name": "Gemini 3.7",
+          "role": "Modelo de IA narrativa"
+        },
+        "openrouter": {
+          "name": "OpenRouter",
+          "role": "API multimodelo"
+        },
+        "amplify": {
+          "name": "AWS Amplify",
+          "role": "Alojamiento en la nube"
+        },
+        "mapGenerator": {
+          "name": "Generador de mapas",
+          "role": "Motor procedural"
+        },
+        "nanoBanana": {
+          "name": "Nano Banana",
+          "role": "Síntesis de escenas"
+        },
+        "jsonSchema": {
+          "name": "JSON Schema",
+          "role": "IA estructurada"
+        },
+        "docker": {
+          "name": "Docker",
+          "role": "En contenedores"
+        },
+        "reactRouter": {
+          "name": "React Router 7",
+          "role": "Enrutamiento del cliente"
+        }
+      }
+    },
+    "faq": {
+      "badge": "Preguntas y respuestas",
+      "titleBefore": "Preguntas ",
+      "titleHighlight": "frecuentes",
+      "items": {
+        "what": {
+          "question": "¿Qué es Literal Storyboard?",
+          "answer": "Literal Storyboard es un agente de juego autónomo con IA y un RPG de fantasía interactivo creado para el AWS Game Builder Hackathon. Orquesta momentos narrativos dinámicos, generación visual de escenas en tiempo real, cartografía procedural y mecánicas de diplomacia basadas en el sentimiento."
+        },
+        "how": {
+          "question": "¿Cómo funcionan el Agente de Juego con IA y la mecánica de sentimiento?",
+          "answer": "Cada ciudad que visita en la ruta procedural genera un nuevo momento narrativo y un dilema moral impulsados por Google Gemini 3.7 Flash. Cuando responde, el agente Árbitro de Sentimiento evalúa el tono semántico y la moral de sus palabras: las respuestas solidarias, amables y valientes ganan aliados (+1), mientras que las respuestas hostiles o cínicas crean enemigos (+1). Liderar por 3 aliados gana el reino; quedar 3 por detrás hace que Eldoria le dé la espalda."
+        },
+        "apiKey": {
+          "question": "¿Necesito una clave de API de OpenRouter para jugar?",
+          "answer": "¡No! Literal Storyboard se puede jugar por completo desde el primer momento sin ninguna clave de API. El juego recurre automáticamente a arcos argumentales de alta fantasía seleccionados e ilustraciones incluidas. Añadir una clave de OpenRouter a su .env desbloquea historias generativas infinitas en vivo y fondos de escena en 16:9 pintados dinámicamente."
+        },
+        "swapModels": {
+          "question": "¿Puedo cambiar los modelos de IA subyacentes?",
+          "answer": "¡Sí! Literal Storyboard cuenta con una arquitectura conectable mediante OpenRouter. Puede dirigir la generación de historias, el árbitro de sentimiento y el pintor de escenas a cualquier modelo de OpenRouter (como Claude Haiku 4.5, GPT-5.4-mini o Flux.2) simplemente actualizando src/ai_handler/models.ts."
+        },
+        "tech": {
+          "question": "¿Qué tecnologías impulsan este proyecto?",
+          "answer": "El proyecto está creado con React 19, TypeScript, Vite 8, Tailwind CSS v4, alojamiento en AWS Amplify, la API de OpenRouter (Gemini 3.7 Flash y Gemini 3.1 Flash Lite Image) y el motor procedural Fantasy Map Generator."
+        }
+      }
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "Acerca de Literal Storyboard — Motor y arquitectura de IA",
+      "description": "Cómo Literal Storyboard combina un mundo procedural con semilla, un motor de RPG determinista, guardados locales persistentes y agentes narrativos de IA validados."
+    },
+    "eyebrow": "Acerca del proyecto",
+    "title": "Literal Storyboard",
+    "intro": "Un RPG de mundo vivo impulsado por IA donde cada decisión cambia la historia. El proyecto nació en el AWS Game Builder Hackathon como un prototipo de dados y diálogo. Desde entonces ha evolucionado hacia un RPG modular y persistente: mundos procedurales, política de facciones, relaciones con compañeros, combate por turnos y un motor determinista bajo una capa narrativa de IA.",
+    "productPrinciple": {
+      "title": "El principio del producto",
+      "pillars": {
+        "possibilities": {
+          "title": "La IA crea posibilidades",
+          "body": "El Director Narrativo reúne contexto por niveles, enruta tareas específicas por rol, valida respuestas estructuradas y mantiene la prosa coherente con el registro canónico."
+        },
+        "engineDecides": {
+          "title": "El motor decide",
+          "body": "Los efectos propuestos por un agente se verifican contra objetos, misiones, ubicaciones, facciones y límites numéricos registrados. Los efectos inválidos se rechazan, no se aplican en silencio."
+        },
+        "worldPersists": {
+          "title": "El mundo persiste",
+          "body": "Cada acción con consecuencias es un evento del motor. Los eventos hacen avanzar misiones, relaciones, facciones y la crónica, y luego guardan automáticamente una instantánea versionada."
+        }
+      }
+    },
+    "whatYouCanDo": {
+      "title": "Lo que puede hacer",
+      "features": {
+        "worlds": {
+          "title": "Mundos vivos con semilla",
+          "body": "Las regiones, biomas, asentamientos, caminos, facciones, PNJ, tiendas, secretos y misiones se generan a partir de una semilla reproducible y se validan como un único mundo conectado."
+        },
+        "engine": {
+          "title": "Motor determinista",
+          "body": "Las tiradas de d20, el combate, el botín, la economía, la artesanía, el progreso de misiones y los finales los resuelve el motor. La prosa de la IA no puede reescribir una tirada."
+        },
+        "memory": {
+          "title": "Personajes con memoria",
+          "body": "Cada PNJ importante registra confianza, afecto, respeto, lealtad, miedo y rivalidad, además de recuerdos que se recuperan por relevancia, recencia e importancia."
+        },
+        "factions": {
+          "title": "Simulación de facciones",
+          "body": "Las facciones ganan y pierden poder, toman territorio, intensifican rivalidades, emiten contratos y cambian de líder a medida que pasan los días del mundo."
+        },
+        "parties": {
+          "title": "Grupos y progresión",
+          "body": "Reclute compañeros, gestione un grupo activo y una reserva, invierta puntos de atributo y habilidad, fabrique equipo y luche en batallas por turnos."
+        },
+        "consequences": {
+          "title": "Consecuencias persistentes",
+          "body": "Una crónica del mundo, un códice vivo, un diario de misiones, cambios de relación, notas en el mapa y múltiples finales mantienen legible la historia de la campaña."
+        },
+        "persistence": {
+          "title": "Persistencia local primero",
+          "body": "Instantáneas de campaña versionadas, ranuras de guardado manuales, copias de seguridad automáticas, importación/exportación, detección de conflictos y almacenamiento en caché de ilustraciones en IndexedDB."
+        },
+        "offline": {
+          "title": "Jugable sin IA",
+          "body": "La prosa incluida, los encuentros deterministas, el arte sin conexión y un motor de reglas completo mantienen cada campaña jugable si un modelo o una clave no están disponibles."
+        }
+      }
+    },
+    "howATurnWorks": {
+      "title": "Cómo funciona un turno",
+      "steps": {
+        "one": "El jugador realiza una acción validada: viajar, hablar, investigar, luchar, fabricar, usar un objeto o seguir una misión.",
+        "two": "El motor resuelve tiradas, costes, efectos, combate, relaciones y progreso de misiones. Se actualizan las instantáneas de guardado.",
+        "three": "El Director Narrativo construye contexto inmediato, local, de campaña, histórico y canónico, y luego enruta la escena al rol de modelo correspondiente: historia, diálogo, mundo, misión o resumen.",
+        "four": "La salida estructurada de la IA se valida contra el esquema. Los ID de las opciones deben coincidir con las opciones registradas en el motor; el trasfondo debe mantenerse dentro del registro del mundo; los efectos inválidos se descartan.",
+        "five": "Se presenta la prosa validada, mientras el resultado mecánico sigue siendo exactamente el que decidió el motor."
+      }
+    },
+    "technology": {
+      "title": "Tecnología",
+      "note": "Las campañas y los ajustes se guardan en localStorage; las ilustraciones generadas se guardan en IndexedDB. No se requiere cuenta ni backend en la nube para jugar localmente. Las solicitudes de IA van directamente del navegador a OpenRouter cuando se configura una clave y la generación por IA está habilitada."
+    },
+    "cartography": {
+      "title": "Cartografía y simulación",
+      "body": "La geografía del mundo se genera de forma determinista a partir de una semilla. El renderizador dibuja un mapa estilo pergamino con capas de regiones, agrupaciones de terreno, ríos, caminos, niebla de guerra, superposiciones de facciones, marcadores de misiones, indicadores de peligro y notas del jugador. El grafo de viaje se valida por simetría y conectividad. Las facciones simulan turnos a medida que pasan los días del mundo, y cada cambio territorial o político se registra en la crónica del mundo."
+    },
+    "acknowledgements": {
+      "title": "Agradecimientos",
+      "body": "Gracias a OpenRouter por el enrutamiento de modelos; a la familia de modelos Google Gemini por la generación de texto e imágenes; a la comunidad original del AWS Game Builder Hackathon; y a los ecosistemas de código abierto React, Vite, Tailwind, Zustand, Vitest y Playwright. Los mundos y culturas ficticios del juego son contenido generado, no representaciones de lugares o pueblos reales."
+    },
+    "returnToHub": "Volver al Centro de Juego",
+    "createCampaign": "Crear una campaña"
+  },
+  "legal": {
+    "meta": {
+      "privacyTitle": "Política de Privacidad — Literal Storyboard",
+      "privacyDescription": "Cómo Literal Storyboard almacena localmente los datos de campaña y procesa las solicitudes de IA a través de OpenRouter.",
+      "termsTitle": "Términos del Servicio — Literal Storyboard",
+      "termsDescription": "Términos de uso de Literal Storyboard, un RPG de fantasía asistido por IA y local primero."
+    },
+    "eyebrow": "Legal",
+    "privacyTitle": "Política de Privacidad",
+    "termsTitle": "Términos del Servicio",
+    "lastUpdated": "Última actualización: {{date}}",
+    "tabs": {
+      "privacy": "Política de Privacidad",
+      "terms": "Términos del Servicio"
+    },
+    "privacy": {
+      "s1": {
+        "title": "1. Datos de campaña locales",
+        "p1": "Literal Storyboard es un juego de navegador que prioriza lo local. Las campañas, personajes, misiones, relaciones, estado del mundo, ajustes, ranuras de guardado y copias de seguridad se almacenan en el localStorage de su navegador. Las ilustraciones generadas se guardan en IndexedDB. No se crea ninguna cuenta y la aplicación no sube su campaña a un servidor operado por este proyecto.",
+        "p2": "Dado que los guardados son locales, borrar los datos del sitio, usar una ventana privada, cambiar de navegador o cambiar de dispositivo no trasladará sus campañas. Utilice la función de exportación en Mis campañas para conservar una copia de seguridad portátil."
+      },
+      "s2": {
+        "title": "2. Procesamiento de IA mediante OpenRouter",
+        "p1": "Cuando la generación por IA está habilitada y se configura una clave de OpenRouter, la aplicación envía un contexto de escena compacto a OpenRouter. Según la tarea, ese contexto puede incluir la acción elegida por el jugador o una línea de texto libre, la ubicación actual y hechos del mundo, perfiles y recuerdos relevantes de PNJ, texto de misiones activas, entradas recientes de la crónica y sus límites de contenido. No incluye una identidad de cuenta, porque no existe ninguna.",
+        "p2": "Los mensajes para imágenes también se envían a OpenRouter para fondos de escena y retratos cuando la generación de ilustraciones está habilitada. OpenRouter enruta las solicitudes a los proveedores de modelos seleccionados; las políticas de retención y entrenamiento de esos proveedores se rigen por sus propios términos. Consulte:",
+        "links": {
+          "privacy": "Política de Privacidad de OpenRouter →",
+          "terms": "Términos del Servicio de OpenRouter →"
+        },
+        "p3": "Puede deshabilitar la IA narrativa o la generación de ilustraciones en Ajustes, o por campaña al crearla. Con la IA deshabilitada, el juego usa contenido del motor incluido y no realiza solicitudes a OpenRouter."
+      },
+      "s3": {
+        "title": "3. Sus controles y la retención",
+        "p1": "Usted controla los datos locales mediante el gestor de campañas: renombrar, duplicar, exportar, archivar y eliminar campañas, cargar o eliminar ranuras de guardado y sobrescribir versiones en conflicto. Eliminar una campaña borra su instantánea principal, sus ranuras y sus copias de seguridad automáticas de este navegador. Borrar los datos del sitio elimina los ajustes y las ilustraciones en caché.",
+        "p2": "La aplicación no conserva ninguna copia en el servidor y no puede recuperar una campaña que usted elimine localmente. La exportación es la única forma compatible de trasladar una campaña entre navegadores o dispositivos."
+      },
+      "s4": {
+        "title": "4. Recursos de terceros",
+        "p1": "Este despliegue carga fuentes de Google Fonts y puede incluir scripts publicitarios de terceros (por ejemplo, Google AdSense o Infolinks). Esos servicios pueden recibir su dirección IP, información del dispositivo y del navegador, y cookies o identificadores similares conforme a sus propias políticas de privacidad. Puede bloquearlos con una extensión del navegador o un bloqueador de contenido; el juego en sí no depende de scripts publicitarios para funcionar."
+      },
+      "s5": {
+        "title": "5. Menores y contenido sensible",
+        "p1": "El juego es una experiencia de fantasía ficticia destinada a un público general. El contenido de IA está limitado por sus límites de contenido, pero el texto generado aún puede resultar inesperado o inexacto. Se recomienda la supervisión de un adulto para los jugadores más jóvenes. No envíe información personal, sensible o confidencial en los campos de texto libre, ya que ese texto puede enviarse a un proveedor de IA cuando la IA está habilitada."
+      },
+      "s6": {
+        "title": "6. Contacto",
+        "p1": "Puede enviar preguntas sobre esta política o este despliegue a nevatalapp@gmail.com."
+      }
+    },
+    "terms": {
+      "s1": {
+        "title": "1. Aceptación",
+        "p1": "Al utilizar Literal Storyboard, usted acepta estos Términos del Servicio. Si no está de acuerdo, deje de usar la aplicación."
+      },
+      "s2": {
+        "title": "2. El servicio",
+        "p1": "Literal Storyboard es un juego de rol de fantasía educativo y local primero. El motor de juego determinista controla las reglas, las tiradas, el combate, la economía, las misiones, las relaciones y los finales. Los modelos de IA pueden generar prosa narrativa, diálogos, trasfondo, propuestas de misiones e ilustraciones. La salida de la IA es ficción y puede ser incorrecta, incoherente o sorprendente; no constituye asesoramiento, información factual ni una promesa sobre el estado del juego."
+      },
+      "s3": {
+        "title": "3. Uso aceptable",
+        "p1": "Usted acepta no utilizar la aplicación para enviar contenido ilegal, abusivo, acosador o dañino; para intentar extraer credenciales o datos privados; para abusar de los puntos de conexión de IA; ni para interferir con el acceso de otros usuarios. Si proporciona una clave de API de OpenRouter, usted es responsable de su seguridad, de sus límites de gasto y del cumplimiento de los términos de OpenRouter."
+      },
+      "s4": {
+        "title": "4. Guardados, copias de seguridad y disponibilidad",
+        "p1": "Las campañas se almacenan en su navegador. Usted es responsable de exportar las copias de seguridad que le importen. El proyecto no garantiza que localStorage, IndexedDB, una actualización del navegador o un cambio en el despliegue conserven los datos locales. Las migraciones de guardado y las copias de seguridad se ofrecen como salvaguardas de mejor esfuerzo, no como un servicio de recuperación de datos."
+      },
+      "s5": {
+        "title": "5. Proveedores de IA",
+        "p1": "Las funciones asistidas por IA también están sujetas a los Términos del Servicio de OpenRouter. La disponibilidad, el precio y el comportamiento de los modelos pueden cambiar independientemente de este proyecto. Cuando los modelos no están disponibles, el juego recurre al contenido incluido y sigue siendo jugable."
+      },
+      "s6": {
+        "title": "6. Exención y limitación de responsabilidad",
+        "p1": "La aplicación se proporciona «TAL CUAL» y «SEGÚN DISPONIBILIDAD» bajo la Licencia MIT, sin garantías de ningún tipo. En la máxima medida permitida por la ley, los mantenedores del proyecto no son responsables de la pérdida de datos de campaña, la interrupción del juego, el contenido generado por modelos, los fallos de servicios de terceros ni de daños indirectos o consecuentes derivados del uso de la aplicación."
+      },
+      "s7": {
+        "title": "7. Propiedad intelectual",
+        "p1": "El código fuente de la aplicación está disponible bajo la Licencia MIT. Los mundos ficticios, los personajes y el contenido generado en una campaña pertenecen a la experiencia que usted crea con la herramienta. Las bibliotecas, fuentes, scripts publicitarios y modelos de IA de terceros siguen sujetos a sus propias licencias y términos."
+      },
+      "s8": {
+        "title": "8. Cambios y contacto",
+        "p1": "Estos términos pueden actualizarse a medida que el juego evolucione; la versión más reciente se muestra en esta página. Puede enviar preguntas a nevatalapp@gmail.com."
+      }
+    },
+    "backToHub": "← Volver al Centro de Juego",
+    "footerNote": "Literal Storyboard · RPG de fantasía local primero"
+  },
+  "hub": {
+    "meta": {
+      "title": "Literal Storyboard — RPG de mundo vivo impulsado por IA",
+      "description": "Cree un personaje, genere un mundo y juegue un RPG de fantasía persistente donde el motor determinista controla las reglas y la IA da vida al mundo."
+    },
+    "hero": {
+      "badge": "✦ RPG de mundo vivo impulsado por IA",
+      "titleBefore": "El reino ya está ",
+      "titleHighlight": "cambiando.",
+      "body": "Literal Storyboard es un RPG de fantasía persistente donde cada decisión deja una huella. Genere un mundo, cree un personaje, reclute compañeros, navegue por la política de facciones y viva con las consecuencias. La IA crea posibilidades; el motor del juego determina lo que realmente sucede.",
+      "continue": "▶ Continuar aventura",
+      "begin": "✦ Comenzar una nueva campaña",
+      "myCampaigns": "Mis campañas",
+      "creator": "Creador de aventuras",
+      "badges": {
+        "checks": "🎲 Tiradas deterministas",
+        "memory": "🧠 Memoria persistente de PNJ",
+        "saves": "💾 Guardados locales primero",
+        "models": "🌐 Modelos de OpenRouter"
+      },
+      "card": {
+        "inProgress": "Campaña en curso",
+        "noCampaign": "Aún no hay campaña",
+        "chapter": "Capítulo",
+        "level": "Nivel",
+        "location": "Ubicación",
+        "playtime": "Tiempo de juego",
+        "activeLeads": "Pistas activas",
+        "lastPlayed": "Jugado por última vez el {{date}}",
+        "resume": "Reanudar",
+        "manage": "Gestionar",
+        "firstWorld": "Su primer mundo le espera.",
+        "firstWorldBody": "Elija una plantilla, genere una región, escoja un trasfondo y una clase, y conozca a su primer compañero. Tarda alrededor de un minuto.",
+        "createCampaign": "Crear una campaña",
+        "tonightsWorld": "El mundo de esta noche",
+        "notGenerated": "Un reino aún no generado"
+      }
+    },
+    "section": {
+      "title": "Centro de Juego",
+      "subtitle": "Todo lo que necesita para comenzar, reanudar o construir una aventura de mundo vivo.",
+      "signedIn": "Sesión local iniciada como {{name}}"
+    },
+    "actions": {
+      "new": {
+        "title": "Nueva campaña",
+        "body": "Genere un mundo y cree un personaje a partir de una plantilla seleccionada.",
+        "cta": "Crear →"
+      },
+      "campaigns": {
+        "title": "Mis campañas",
+        "body": "Cargue, renombre, duplique, exporte, archive o elimine mundos guardados.",
+        "cta": "Gestionar →"
+      },
+      "creator": {
+        "title": "Creador de aventuras",
+        "body": "Defina su propia premisa, trasfondo, restricciones y punto de partida.",
+        "cta": "Construir →"
+      },
+      "codex": {
+        "title": "Códice vivo",
+        "body": "Lea los descubrimientos, facciones, criaturas y trasfondo de la campaña más reciente.",
+        "bodyEmpty": "Cargue una campaña para leer su códice, que se revela progresivamente.",
+        "cta": "Abrir →"
+      },
+      "achievements": {
+        "title": "Logros",
+        "body": "Siga sus descubrimientos, relaciones, batallas y finales de campaña.",
+        "cta": "Ver →"
+      }
+    },
+    "recent": {
+      "title": "Aventuras recientes",
+      "subtitle": "Sus últimas campañas jugadas, las más nuevas primero.",
+      "viewAll": "Ver todo →",
+      "leads": "{{count}} pistas",
+      "meta": "{{world}} · Capítulo {{chapter}} · Nivel {{level}}",
+      "withCompanions": " · con {{names}}",
+      "continue": "Continuar"
+    },
+    "pillars": {
+      "title": "No es una historia que observa. Es un mundo que cambia.",
+      "world": {
+        "title": "Un mundo vivo",
+        "body": "Las facciones toman territorio, los caminos se vuelven peligrosos y los asentamientos recuerdan lo que usted hizo. Cada cambio se registra y persiste."
+      },
+      "memory": {
+        "title": "Personajes con memoria",
+        "body": "Los PNJ mantienen relaciones de seis dimensiones —confianza, afecto, respeto, lealtad, miedo y rivalidad— y recuerdan lo que importó."
+      },
+      "engine": {
+        "title": "El motor decide",
+        "body": "Las pruebas de habilidad, el combate, el botín y los resultados de las misiones son deterministas. La IA escribe la escena; no puede reescribir las reglas."
+      },
+      "persistence": {
+        "title": "Una historia que persiste",
+        "body": "Las campañas se guardan automáticamente en instantáneas locales versionadas. Cierre la pestaña y reanude exactamente donde lo dejó."
+      }
+    },
+    "closing": {
+      "title": "El motor es el árbitro. La IA es el narrador.",
+      "body": "Cada prueba usa un d20 con semilla más sus modificadores de atributo y habilidad. Los agentes de IA se encargan de la prosa de las escenas, los diálogos, el trasfondo y las sugerencias de misiones, todo validado contra el registro de la campaña antes de que algo pueda tocar el estado del juego. Si el modelo falla, el juego sigue adelante.",
+      "start": "Comenzar una campaña",
+      "aiAccessibility": "IA y accesibilidad"
+    }
+  },
+  "game": {
+    "world": "Mundo",
+    "story": "Historia",
+    "character": "Personaje",
+    "party": "Grupo",
+    "quests": "Misiones",
+    "inventory": "Inventario",
+    "journal": "Diario",
+    "codex": "Códice",
+    "map": "Mapa",
+    "combat": "Combate",
+    "notFoundTitle": "Este camino no está en el mapa.",
+    "notFoundBody": "La página que buscaba no existe o el enlace de la campaña está incompleto.",
+    "backToHub": "Volver al Centro de Juego"
+  },
+  "notFound": {
+    "title": "Este camino no está en el mapa.",
+    "body": "La página que buscaba no existe o el enlace de la campaña está incompleto.",
+    "back": "Volver al Centro de Juego"
+  }
+}

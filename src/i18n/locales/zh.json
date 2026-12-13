@@ -1,0 +1,711 @@
+{
+  "common": {
+    "brand": "Literal Storyboard",
+    "brandTagline": "AI 驱动的活世界 RPG",
+    "gameAgent": "AI 游戏智能体",
+    "livingWorldRpg": "活世界 RPG",
+    "loading": "加载中…",
+    "close": "关闭",
+    "cancel": "取消",
+    "save": "保存",
+    "continue": "继续",
+    "create": "创建",
+    "manage": "管理",
+    "open": "打开",
+    "view": "查看",
+    "resume": "继续游戏",
+    "selected": "已选择",
+    "back": "返回",
+    "backToTop": "回到顶部",
+    "returnToHub": "返回游戏中心",
+    "privacyPolicy": "隐私政策",
+    "termsOfService": "服务条款",
+    "about": "关于",
+    "profile": "个人资料",
+    "achievements": "成就",
+    "settings": "设置",
+    "level": "等级",
+    "chapter": "章节",
+    "location": "地点",
+    "playtime": "游戏时长",
+    "days": "天数",
+    "allies": "盟友",
+    "enemies": "敌人",
+    "companion": "伙伴",
+    "lastUpdated": "最后更新",
+    "startQuest": "开始冒险",
+    "playQuest": "进入冒险",
+    "mainMenu": "主菜单",
+    "returnToRealm": "返回王国总览",
+    "noCampaign": "暂无战役",
+    "campaignInProgress": "战役进行中",
+    "signedInAs": "已在本机以 {{name}} 身份登录",
+    "continueAdventure": "继续冒险",
+    "beginCampaign": "开启新战役",
+    "myCampaigns": "我的战役",
+    "adventureCreator": "冒险创建器",
+    "newCampaign": "新战役",
+    "gameHub": "游戏中心"
+  },
+  "nav": {
+    "aiAgents": "AI 智能体",
+    "simulator": "模拟器",
+    "lore": "传说",
+    "howToPlay": "玩法指南",
+    "about": "关于",
+    "playQuest": "开始冒险",
+    "hub": "中心",
+    "campaigns": "战役",
+    "new": "新建",
+    "creator": "创建器",
+    "settings": "设置",
+    "achievements": "成就",
+    "profile": "个人资料",
+    "mainNavigation": "主导航",
+    "footerNavigation": "页脚导航",
+    "mobileNavigation": "移动端导航"
+  },
+  "footer": {
+    "tagline": "一款创新的 AI 游戏智能体 RPG，融合 OpenRouter 与 Google Gemini 3.7 Flash 的叙事能力、实时情感分析以及程序化奇幻地图生成。",
+    "hackathon": "为 AWS Game Builder Hackathon 而创作。",
+    "quickNavigation": "快速导航",
+    "startQuest": "开始冒险",
+    "agentSandbox": "AI 智能体沙盒",
+    "agentArchitecture": "智能体架构",
+    "eldoriaLore": "Eldoria 传说",
+    "aboutProject": "关于项目",
+    "resources": "开源与 API",
+    "githubRepo": "GitHub 仓库",
+    "openrouter": "OpenRouter AI",
+    "awsAmplify": "AWS Amplify",
+    "copyright": "© {{year}} Literal Storyboard Team。以 MIT 许可证分发。 · 隐私政策 · 服务条款 · 本项目隶属于 nevatal.id，仅用于教育目的。",
+    "kingdom": "Eldoria 王国",
+    "backToTop": "回到顶部 ↑",
+    "educational": "Literal Storyboard · 由 Nevatal 打造的教育性 AI 叙事实验。",
+    "disclaimer": "本作是一款虚构的教育性游戏。AI 生成内容由确定性游戏引擎审核；战役与存档均保存在您的浏览器本地。无需账户，也无需云同步。"
+  },
+  "landing": {
+    "meta": {
+      "title": "Literal Storyboard — AI 奇幻游戏智能体与互动叙事 RPG",
+      "description": "在 Eldoria 体验自主 AI 叙事。由 Gemini 驱动的动态游戏智能体生成剧情节点、绘制鲜活场景背景，并通过语气情感机制评判玩家的道德取向。"
+    },
+    "hero": {
+      "badge": "AWS Game Builder Hackathon",
+      "poweredBy": "由 Gemini 3.7 Flash 与 OpenRouter 驱动",
+      "titleLine1": "LITERAL",
+      "titleLine2": "STORYBOARD",
+      "subtitle": "踏入 Eldoria——一个鲜活的王国。自主 AI 智能体在此编织随您而动的剧情节点，绘制动态生成的场景，并衡量您话语中的道德基调，为您加冕英雄，或为您树起仇敌。",
+      "pillars": {
+        "storyBeats": "AI 剧情节点",
+        "storyBeatsModel": "Gemini 3.7 Flash",
+        "scenePainter": "场景绘师",
+        "scenePainterModel": "Nano Banana 2",
+        "sentimentArbiter": "情感裁决者",
+        "sentimentArbiterModel": "盟友 vs 敌人"
+      },
+      "ctaEmbark": "踏上征程",
+      "ctaSimulator": "试用智能体模拟器",
+      "ctaLore": "探索传说 ↓",
+      "statusLive": "实时 AI 引擎运行中（OpenRouter 已连接）",
+      "statusOffline": "即时畅玩模式已就绪（离线高奇幻引擎）",
+      "preview": {
+        "agentLabel": "Eldoria 王国智能体 v1.0",
+        "liveSimulator": "实时模拟器",
+        "cityBadge": "📍 Oakhaven 城",
+        "npcBadge": "NPC：卫队长",
+        "playerToken": "您的旅人",
+        "leadingBy": "以 +{{margin}} 盟友领先",
+        "quote": "\"直说吧，旅人。Malakar 的爪牙潜藏在这座港口的每一道阴影之后。\"",
+        "tugOfWar": "拉锯战（领先 +{{margin}} 即胜）",
+        "arbiterQuote": "AI 情感裁决者：\"您的话语彰显了对 Eldoria 律法的敬畏。\""
+      },
+      "metrics": {
+        "cartographyValue": "100%",
+        "cartographyLabel": "程序化地图绘制",
+        "storyEngineValue": "Gemini 3.7",
+        "storyEngineLabel": "Flash 故事引擎",
+        "sentimentValue": "< 500ms",
+        "sentimentLabel": "情感分析",
+        "setupValue": "零配置",
+        "setupLabel": "免费离线与在线"
+      }
+    },
+    "simulator": {
+      "badge": "实时智能体沙盒",
+      "titleBefore": "体验",
+      "titleHighlight": "AI 游戏智能体",
+      "subtitle": "在下方与一位 Eldoria 居民展开对话。请谨慎措辞——我们的 AI 情感裁决者会实时评估您回复中的道德与语气。",
+      "encounterWith": "邂逅 {{npc}}",
+      "asks": "{{npc}} 问道：",
+      "selectResponse": "选择您的回应：",
+      "allyGained": "🤝 获得盟友（+1）",
+      "enemyCreated": "⚔️ 结下敌人（+1）",
+      "verdict": "AI 情感裁决",
+      "scenarios": {
+        "dareth": {
+          "npc": "Dareth",
+          "location": "Rivergate 酒馆",
+          "role": "酒馆老板",
+          "beat": "您自暮色中踏入店内，Dareth 正擦拭着一张伤痕累累的橡木柜台。酒客卫兵们的低语戛然而止。",
+          "question": "他们说 Alden 国王的骑士夹着尾巴逃离了要塞。我们凭什么为一张空王座赌上收成？",
+          "options": {
+            "one": {
+              "text": "国王并未舍弃 Eldoria；此刻四位勇士正进军 Shadowmoor，夺回被窃之物。",
+              "reason": "Dareth 眼中重燃希望。他将一杯酒推过桌面，并誓言全村效忠。"
+            },
+            "two": {
+              "text": "若您执意如此，就守着那点可怜的粮食吧，懦夫。待 Malakar 的幽灵降临，您的钱币救不了您。",
+              "reason": "Dareth 眉头深锁，朝门口示意。酒客们满怀愤懑地转过身去。"
+            },
+            "three": {
+              "text": "我只求通行与栖身之所。无论王冠将遭何命运，您的款待我必铭记。",
+              "reason": "Dareth 谨慎地点头，欣赏您的从容与敬意。他低声透露了一条隐秘的山口。"
+            }
+          }
+        },
+        "valen": {
+          "npc": "Valen 队长",
+          "location": "Ironclad 要塞",
+          "role": "驻军指挥官",
+          "beat": "铁制火炬照亮高厅。Valen 伫立在一张插满黑铁标记的作战地图前。",
+          "question": "我们扼守西面山口，但部下已厌倦了幻影警报。您有何证据证明那巫师正朝我们的城门进发？",
+          "options": {
+            "one": {
+              "text": "Shadowmoor 的腐化已在毒害东边的水井。与吾等并肩，队长，我们将一同击破他的先锋。",
+              "reason": "Valen 满怀信念，一拳砸在桌上。他承诺调拨五十名重骑兵助您一臂之力。"
+            },
+            "two": {
+              "text": "若您的部下连阴影都惧怕，或许 Eldoria 需要真正的士兵来守卫边境。",
+              "reason": "Valen 下颌紧绷。他命卫兵将您从城垛押入冷雨之中。"
+            },
+            "three": {
+              "text": "我不带军队，只带真相：我们每拖延一刻，翡翠王冠便多喂养 Malakar 的黑暗仪式一分。",
+              "reason": "Valen 凝神倾听，并派出他最得力的斥候，引领您穿越险峻的峭壁。"
+            }
+          }
+        },
+        "lyra": {
+          "npc": "草药师 Lyra",
+          "location": "Silverwood 前哨",
+          "role": "森林秘术师",
+          "beat": "低矮的木檐下悬着一篮篮干枯的夜影草与银蕨。Lyra 正照看着一只咕嘟作响的黄铜坩埚。",
+          "question": "旅人，前路弥漫着受诅咒的迷雾。许多追寻荣耀者，最终只留下白骨。",
+          "options": {
+            "one": {
+              "text": "我们所求并非荣耀，而是为那些无力抵御黑暗之人求得安宁。",
+              "reason": "Lyra 温柔一笑，递给您一瓶发光的接骨木药膏，用以驱散暗影诅咒。"
+            },
+            "two": {
+              "text": "别挡我的路，老巫婆。我不需要您的谜语，也不需要您的迷信。",
+              "reason": "Lyra 消失在厚重的帘幕之后。街上一阵刺骨寒风，吹熄了您的提灯。"
+            },
+            "three": {
+              "text": "任何险途都需谨慎。您可愿分享 Silverwood 迷雾的秘密？",
+              "reason": "Lyra 为您的谦逊所动，将森林中安全的灵脉标在您的地图上。"
+            }
+          }
+        }
+      }
+    },
+    "pillars": {
+      "badge": "智能体架构",
+      "titleBefore": "四大支柱：",
+      "titleHighlight": "Literal Storyboard",
+      "subtitle": "由专精 AI 智能体与程序化子系统共同打造，成就一场可无限重玩、以叙事驱动的奇幻体验。",
+      "engine1": {
+        "eyebrow": "引擎 01",
+        "title": "AI 说书人智能体",
+        "description": "经由 OpenRouter 调用 Google Gemini 3.7 Flash，为每一处程序化聚落构思贴合情境的剧情节点与鲜活的人物对白。",
+        "footer": "JSON Schema 严格结构化输出"
+      },
+      "engine2": {
+        "eyebrow": "引擎 02",
+        "title": "场景绘师智能体",
+        "description": "借助 Gemini 3.1 Flash Lite Image 为每个剧情节点动态合成专属 16:9 场景画作，呈现令人屏息的景致，随您的阅读缓缓浮现。",
+        "footer": "16:9 实时生成"
+      },
+      "engine3": {
+        "eyebrow": "引擎 03",
+        "title": "情感裁决者",
+        "description": "解析语义细微之处与玩家语气。仁慈与骑士精神可召集镇民（+1 盟友），冷酷贪婪则播下猜忌（+1 敌人），维系一场动态拉锯。",
+        "footer": "阵营拉锯（+3 获胜）"
+      },
+      "engine4": {
+        "eyebrow": "引擎 04",
+        "title": "程序化地图引擎",
+        "description": "与 Fantasy Map Generator 集成，计算相对坐标的路径与城市里程碑，使战役在任意屏幕尺寸下都能无缝延展。",
+        "footer": "8–32 条动态城市路线"
+      }
+    },
+    "lore": {
+      "badge": "王国编年史",
+      "titleBefore": "Eldoria 的",
+      "titleHighlight": "传说",
+      "subtitle": "由神圣翡翠王冠维系的古老和平已然破碎。巫师 Malakar 将圣物盗入凋敝的 Shadowmoor。四位传奇勇士策马而出——而您，追随他们的足迹。",
+      "companions": {
+        "roderick": {
+          "name": "Roderick 爵士",
+          "title": "典范骑士",
+          "role": "先锋剑士",
+          "bio": "Eldoria 皇家卫队首席骑士。在 Highspire 围城战中，他以坚不可摧的荣誉准则与精湛剑术鼓舞了整个王国。",
+          "quote": "我的剑只听从正义与真正的王冠。",
+          "trait": "+勇气与骑士精神"
+        },
+        "elysia": {
+          "name": "Elysia",
+          "title": "精灵弓手",
+          "role": "低语林地的斥候",
+          "bio": "古老森林的守护者，箭无虚发。她能读懂远古石上的踪迹，亦能在风中察觉 Malakar 的邪恶巫术。",
+          "quote": "树木记得王冠的光芒。我们必将让它重归。",
+          "trait": "+野外生存与洞察"
+        },
+        "thrain": {
+          "name": "Thrain",
+          "title": "铁铸矮人",
+          "role": "狂战士与锻造大师",
+          "bio": "Deepcrag 大厅的百战老兵。他手持祖传符文战斧，意志坚不可摧，既不惧野兽，也不惧暗影巫师。",
+          "quote": "让 Malakar 躲进黑暗里去吧！我的斧头火花够亮！",
+          "trait": "+坚韧与强健"
+        },
+        "soraya": {
+          "name": "Soraya",
+          "title": "星界奥术师",
+          "role": "远古灵脉咒法学者",
+          "bio": "编织天界光辉与净化结界之人。她对禁忌符文的深厚学识，正是刺穿 Malakar 黑暗堡垒的关键。",
+          "quote": "魔法无所谓残酷或仁慈；它只是我们意志的真相。",
+          "trait": "+奥术与净化"
+        }
+      }
+    },
+    "embark": {
+      "badge": "互动游戏启动器",
+      "titleBefore": "踏上您的",
+      "titleHighlight": "旅程",
+      "subtitle": "准备您的旅人，设定穿越 Eldoria 的路线长度，然后策马进入故事。",
+      "nameLabel": "旅人姓名或称号",
+      "namePlaceholder": "例如：Aedan the Just、Oakhaven 的 Lyanna",
+      "nameError": "请为您的旅人输入姓名。",
+      "companionLabel": "选择您的伙伴原型",
+      "routeLabel": "路线上的城市（8–32）",
+      "routeOptions": {
+        "8": "8 座城市 — 快速遭遇战（约 5 分钟）",
+        "12": "12 座城市 — 标准任务（约 10 分钟）",
+        "16": "16 座城市 — 扩展战役（约 15 分钟）",
+        "24": "24 座城市 — 史诗远征（约 25 分钟）",
+        "32": "32 座城市 — 宏伟王国传奇（约 35 分钟）"
+      },
+      "victoryTitle": "胜利条件",
+      "victoryBody": "在敌人之前将盟友优势提升至 +{{margin}}，即可重铸翡翠王冠。若敌人领先 {{margin}}，王国便将沦陷。",
+      "offlineTitle": "离线或免费畅玩：",
+      "offlineBody": "您已可使用内置故事与高清奇幻画作开始游戏！若要启用实时生成式 AI 叙事与场景绘制，请在 .env 中添加 VITE_OPENROUTER_API_KEY。",
+      "submit": "启动任务，开启冒险"
+    },
+    "howToPlay": {
+      "badge": "游戏循环",
+      "titleBefore": "如何游玩 ",
+      "titleHighlight": "Literal Storyboard",
+      "subtitle": "一场流畅的回合制冒险，将经典桌游机制与生成式 AI 叙事融为一体。",
+      "steps": {
+        "one": {
+          "title": "掷骰前行",
+          "body": "轮到您时掷骰（1–6），让队伍棋子沿着程序化生成的奇幻地图，逐城前进。"
+        },
+        "two": {
+          "title": "邂逅 NPC",
+          "body": "抵达后进入视觉小说模式。居民会分享当地传说、关于 Malakar 的流言，并向您提出道德抉择。"
+        },
+        "three": {
+          "title": "慎言择语",
+          "body": "选择您的回应。AI 情感裁决者会评估您的道德语气——支持与善意的话语赢得盟友，残酷则树敌。"
+        },
+        "four": {
+          "title": "领先 3 点即胜",
+          "body": "保持 +3 的盟友优势，即可召集王国、夺回翡翠王冠。若落后 3 点，王国将弃您而去。"
+        }
+      }
+    },
+    "tech": {
+      "badge": "现代技术基石",
+      "titleBefore": "以",
+      "titleHighlight": "前沿",
+      "titleAfter": "工具打造",
+      "subtitle": "高性能 Web 架构，针对快速推理、响应式地图绘制与可扩展云部署全面优化。",
+      "stack": {
+        "react": {
+          "name": "React 19",
+          "role": "UI 框架"
+        },
+        "typescript": {
+          "name": "TypeScript",
+          "role": "类型安全"
+        },
+        "vite": {
+          "name": "Vite 8",
+          "role": "构建工具"
+        },
+        "tailwind": {
+          "name": "Tailwind CSS 4",
+          "role": "设计系统"
+        },
+        "gemini": {
+          "name": "Gemini 3.7",
+          "role": "故事 AI 模型"
+        },
+        "openrouter": {
+          "name": "OpenRouter",
+          "role": "多模型 API"
+        },
+        "amplify": {
+          "name": "AWS Amplify",
+          "role": "云端托管"
+        },
+        "mapGenerator": {
+          "name": "地图生成器",
+          "role": "程序化引擎"
+        },
+        "nanoBanana": {
+          "name": "Nano Banana",
+          "role": "场景合成"
+        },
+        "jsonSchema": {
+          "name": "JSON Schema",
+          "role": "结构化 AI"
+        },
+        "docker": {
+          "name": "Docker",
+          "role": "容器化"
+        },
+        "reactRouter": {
+          "name": "React Router 7",
+          "role": "客户端路由"
+        }
+      }
+    },
+    "faq": {
+      "badge": "常见问题",
+      "titleBefore": "常见",
+      "titleHighlight": "问题",
+      "items": {
+        "what": {
+          "question": "什么是 Literal Storyboard？",
+          "answer": "Literal Storyboard 是一款自主 AI 游戏智能体与互动奇幻 RPG，专为 AWS Game Builder Hackathon 打造。它统筹动态剧情节点、实时视觉场景生成、程序化地图绘制，以及基于情感的博弈机制。"
+        },
+        "how": {
+          "question": "AI 游戏智能体与情感机制如何运作？",
+          "answer": "您沿程序化路线造访的每座城市，都会经由 Google Gemini 3.7 Flash 生成全新的剧情节点与道德困境。当您作出回应，情感裁决者智能体会评估您话语的语义语气与道德取向：支持、友善且勇敢的回答可赢得盟友（+1），而敌对或愤世嫉俗的回应则结下敌人（+1）。盟友领先 3 点即可赢得王国；落后 3 点，Eldoria 便将背离您。"
+        },
+        "apiKey": {
+          "question": "游玩需要 OpenRouter API 密钥吗？",
+          "answer": "不需要！Literal Storyboard 开箱即可完整游玩，无需任何 API 密钥。游戏会自动回退至精选的高奇幻故事线与内置画作。在 .env 中添加 OpenRouter 密钥，即可解锁无限的实时生成故事与动态绘制的 16:9 场景背景。"
+        },
+        "swapModels": {
+          "question": "我可以更换底层 AI 模型吗？",
+          "answer": "可以！Literal Storyboard 通过 OpenRouter 实现可插拔架构。您只需更新 src/ai_handler/models.ts，即可将故事生成、情感裁决者与场景绘师指向 OpenRouter 上的任意模型（例如 Claude Haiku 4.5、GPT-5.4-mini 或 Flux.2）。"
+        },
+        "tech": {
+          "question": "这个项目由哪些技术驱动？",
+          "answer": "本项目采用 React 19、TypeScript、Vite 8、Tailwind CSS v4、AWS Amplify 托管、OpenRouter API（Gemini 3.7 Flash 与 Gemini 3.1 Flash Lite Image），以及 Fantasy Map Generator 程序化引擎构建。"
+        }
+      }
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "关于 Literal Storyboard — 引擎与 AI 架构",
+      "description": "Literal Storyboard 如何将种子化程序化世界、确定性 RPG 引擎、本地持久存档与经验证的 AI 叙事智能体融为一体。"
+    },
+    "eyebrow": "关于项目",
+    "title": "Literal Storyboard",
+    "intro": "一款 AI 驱动的活世界 RPG，您的每个抉择都会改写故事。项目始于 AWS Game Builder Hackathon 上的掷骰与对话原型，此后逐步演化为持久、模块化的 RPG：程序化世界、阵营政治、伙伴关系、回合制战斗，以及潜藏于 AI 叙事层之下的确定性引擎。",
+    "productPrinciple": {
+      "title": "产品原则",
+      "pillars": {
+        "possibilities": {
+          "title": "AI 创造可能",
+          "body": "叙事总监会汇编分层上下文，路由各类角色任务，校验结构化响应，并确保行文与正典登记表保持一致。"
+        },
+        "engineDecides": {
+          "title": "引擎作出裁定",
+          "body": "智能体提出的效果会对照已登记的物品、任务、地点、阵营与数值上限进行核查。无效效果将被拒绝，而非悄然生效。"
+        },
+        "worldPersists": {
+          "title": "世界持续存续",
+          "body": "每一个具有后果的行动都是一次引擎事件。事件推动任务、关系、阵营与编年史发展，随后自动保存为带版本的快照。"
+        }
+      }
+    },
+    "whatYouCanDo": {
+      "title": "您可以做什么",
+      "features": {
+        "worlds": {
+          "title": "种子化活世界",
+          "body": "区域、生态群系、聚落、道路、阵营、NPC、商店、秘密与任务皆由可复现的种子生成，并作为一张连通的完整世界接受校验。"
+        },
+        "engine": {
+          "title": "确定性引擎",
+          "body": "d20 检定、战斗、战利品、经济、制作、任务进度与结局均由引擎裁定。AI 的行文无法改写骰子结果。"
+        },
+        "memory": {
+          "title": "拥有记忆的角色",
+          "body": "每位重要 NPC 都会记录信任、好感、敬意、忠诚、恐惧与敌意，以及按相关性、时间远近与重要程度检索的记忆。"
+        },
+        "factions": {
+          "title": "阵营模拟",
+          "body": "随着世界内天数流逝，阵营会获得或失去权力、占领领地、激化敌对、发布契约并更替领袖。"
+        },
+        "parties": {
+          "title": "队伍与成长",
+          "body": "招募伙伴，管理出战队伍与后备名册，分配属性与技能点，制作装备，并进行回合制战斗。"
+        },
+        "consequences": {
+          "title": "持久后果",
+          "body": "世界编年史、活体图鉴、任务日志、关系变化、地图注记与多重结局，让战役的历史始终清晰可读。"
+        },
+        "persistence": {
+          "title": "本地优先持久化",
+          "body": "带版本的战役快照、手动存档栏位、自动备份、导入/导出、冲突检测，以及 IndexedDB 画作缓存。"
+        },
+        "offline": {
+          "title": "无 AI 亦可游玩",
+          "body": "内置行文、确定性遭遇、离线美术与完整的规则引擎，确保即使模型或密钥不可用，每场战役依然可玩。"
+        }
+      }
+    },
+    "howATurnWorks": {
+      "title": "回合如何进行",
+      "steps": {
+        "one": "玩家执行一项经校验的行动：旅行、交谈、调查、战斗、制作、使用物品，或推进任务。",
+        "two": "引擎裁定检定、消耗、效果、战斗、关系与任务进度，并更新存档快照。",
+        "three": "叙事总监构建即时、局部、战役、历史与正典上下文，随后将场景路由至故事、对话、世界、任务或摘要模型角色。",
+        "four": "结构化 AI 输出会经过模式校验。选项 ID 必须与引擎登记的选项一致；传说内容必须留在世界登记表范围内；无效效果将被丢弃。",
+        "five": "经校验的行文得以呈现，而机制层面的结果仍严格遵循引擎的裁定。"
+      }
+    },
+    "technology": {
+      "title": "技术",
+      "note": "战役与设置存放于 localStorage；生成的画作存放于 IndexedDB。本地游玩无需账户或云端后端。配置密钥并启用 AI 生成后，AI 请求会直接从浏览器发往 OpenRouter。"
+    },
+    "cartography": {
+      "title": "地图绘制与模拟",
+      "body": "世界地理由种子确定性地生成。渲染器绘制羊皮纸风格地图，呈现区域底色、地形群落、河流、道路、战争迷雾、阵营覆盖层、任务标记、危险指示与玩家注记。旅行图会经过对称性与连通性校验。随着世界内天数流逝，阵营逐回合模拟，每一次领土或政治变动都会记入世界编年史。"
+    },
+    "acknowledgements": {
+      "title": "致谢",
+      "body": "感谢 OpenRouter 提供的模型路由；Google Gemini 模型家族提供的文本与图像生成；最初的 AWS Game Builder Hackathon 社区；以及开源 React、Vite、Tailwind、Zustand、Vitest 与 Playwright 生态。游戏中的虚构世界与文化均为生成内容，并非对真实地点或民族的描绘。"
+    },
+    "returnToHub": "返回游戏中心",
+    "createCampaign": "创建战役"
+  },
+  "legal": {
+    "meta": {
+      "privacyTitle": "隐私政策 — Literal Storyboard",
+      "privacyDescription": "Literal Storyboard 如何在本地存储战役数据，并通过 OpenRouter 处理 AI 请求。",
+      "termsTitle": "服务条款 — Literal Storyboard",
+      "termsDescription": "使用 Literal Storyboard 这款本地优先、AI 辅助的奇幻 RPG 的条款。"
+    },
+    "eyebrow": "法律",
+    "privacyTitle": "隐私政策",
+    "termsTitle": "服务条款",
+    "lastUpdated": "最后更新：{{date}}",
+    "tabs": {
+      "privacy": "隐私政策",
+      "terms": "服务条款"
+    },
+    "privacy": {
+      "s1": {
+        "title": "1. 本地优先的战役数据",
+        "p1": "Literal Storyboard 是一款本地优先的浏览器游戏。战役、角色、任务、关系、世界状态、设置、存档栏位与备份均存储在您浏览器的 localStorage 中。生成的画作存放于 IndexedDB。应用不会创建账户，也不会将您的战役上传至本项目运营的服务器。",
+        "p2": "由于存档位于本地，清除站点数据、使用隐私窗口、更换浏览器或更换设备都不会带走您的战役。请使用“我的战役”中的导出功能，保留一份可迁移的备份。"
+      },
+      "s2": {
+        "title": "2. 通过 OpenRouter 进行的 AI 处理",
+        "p1": "当启用 AI 生成并配置 OpenRouter 密钥后，应用会向 OpenRouter 发送一份精简的场景上下文。视任务而定，该上下文可能包含玩家选择的行动或自由文本、当前位置与世界事实、相关 NPC 档案与记忆、进行中的任务文本、近期编年史条目，以及您的内容边界。它不包含账户身份，因为本应用并无账户。",
+        "p2": "启用画作生成时，图像提示词也会发送至 OpenRouter，用于场景背景与肖像。OpenRouter 会将请求路由至所选模型提供商；这些提供商的数据保留与训练政策受其自身条款约束。请查阅：",
+        "links": {
+          "privacy": "OpenRouter 隐私政策 →",
+          "terms": "OpenRouter 服务条款 →"
+        },
+        "p3": "您可以在设置中停用叙事 AI 或画作生成，也可在创建战役时按战役单独关闭。停用 AI 后，游戏将使用内置引擎内容，不会向 OpenRouter 发出任何请求。"
+      },
+      "s3": {
+        "title": "3. 您的控制权与数据保留",
+        "p1": "您可通过战役管理器掌控本地数据：重命名、复制、导出、归档、删除战役，加载或删除存档栏位，以及覆盖冲突版本。删除战役会从此浏览器中移除其主要快照、存档栏位与自动备份。清除站点数据则会移除设置与缓存的画作。",
+        "p2": "应用不保留任何服务器端副本，也无法恢复您在本地删除的战役。导出是在浏览器或设备之间迁移战役的唯一受支持方式。"
+      },
+      "s4": {
+        "title": "4. 第三方资源",
+        "p1": "本次部署会从 Google Fonts 加载字体，并可能包含第三方广告脚本（例如 Google AdSense 或 Infolinks）。这些服务可能依据其自身隐私政策接收您的 IP 地址、设备与浏览器信息，以及 Cookie 或类似标识符。您可以使用浏览器扩展或内容拦截器将其屏蔽；游戏本身并不依赖广告脚本运行。"
+      },
+      "s5": {
+        "title": "5. 儿童与敏感内容",
+        "p1": "本游戏是一款面向大众的虚构奇幻体验。AI 内容受您的内容边界约束，但生成的文本仍可能出乎意料或不准确。建议年幼玩家在家长监督下游玩。请勿在自由文本字段中提交个人、敏感或机密信息，因为启用 AI 时，这些文本可能会发送至 AI 提供商。"
+      },
+      "s6": {
+        "title": "6. 联系方式",
+        "p1": "如对本政策或本次部署有疑问，请联系 nevatalapp@gmail.com。"
+      }
+    },
+    "terms": {
+      "s1": {
+        "title": "1. 接受条款",
+        "p1": "使用 Literal Storyboard，即表示您同意本服务条款。若您不同意，请停止使用本应用。"
+      },
+      "s2": {
+        "title": "2. 服务内容",
+        "p1": "Literal Storyboard 是一款教育性、本地优先的奇幻角色扮演游戏。确定性游戏引擎掌管规则、检定、战斗、经济、任务、关系与结局。AI 模型可生成叙事行文、对话、传说、任务提案与画作。AI 输出属于虚构内容，可能不准确、前后矛盾或出人意料；它不构成建议、事实信息，也不构成对游戏状态的承诺。"
+      },
+      "s3": {
+        "title": "3. 可接受的使用方式",
+        "p1": "您同意不利用本应用提交违法、辱骂、骚扰或有害内容；不试图获取凭据或私人数据；不滥用 AI 端点；不干扰其他用户的访问。若您提供 OpenRouter API 密钥，您须自行负责其安全、支出限额，以及对 OpenRouter 条款的遵守。"
+      },
+      "s4": {
+        "title": "4. 存档、备份与可用性",
+        "p1": "战役存储在您的浏览器中。您有责任导出您所珍视的备份。本项目不保证 localStorage、IndexedDB、浏览器更新或部署变更能够保留本地数据。存档迁移与备份系尽力而为的保障措施，而非数据恢复服务。"
+      },
+      "s5": {
+        "title": "5. AI 提供商",
+        "p1": "AI 辅助功能同时受 OpenRouter 服务条款约束。模型可用性、定价与行为可能独立于本项目而变化。当模型不可用时，游戏会回退至内置内容并保持可玩。"
+      },
+      "s6": {
+        "title": "6. 免责声明与责任限制",
+        "p1": "本应用依 MIT 许可证按“现状”与“现有可用”基础提供，不作任何形式的保证。在法律允许的最大范围内，项目维护者不对丢失的战役数据、游玩中断、模型生成内容、第三方服务故障，或因使用本应用而产生的任何间接或后果性损害承担责任。"
+      },
+      "s7": {
+        "title": "7. 知识产权",
+        "p1": "本应用的源代码依 MIT 许可证提供。战役中的虚构世界、角色与生成内容归属于您借助本工具创造的体验。第三方库、字体、广告脚本与 AI 模型仍受其各自许可证与条款约束。"
+      },
+      "s8": {
+        "title": "8. 变更与联系",
+        "p1": "随着游戏演进，本条款可能更新；最新版本将展示于本页面。如有疑问，请联系 nevatalapp@gmail.com。"
+      }
+    },
+    "backToHub": "← 返回游戏中心",
+    "footerNote": "Literal Storyboard · 本地优先的奇幻 RPG"
+  },
+  "hub": {
+    "meta": {
+      "title": "Literal Storyboard — AI 驱动的活世界 RPG",
+      "description": "创建角色、生成世界，畅玩一款持久奇幻 RPG：规则由确定性引擎掌管，AI 则让世界鲜活起来。"
+    },
+    "hero": {
+      "badge": "✦ AI 驱动的活世界 RPG",
+      "titleBefore": "王国正",
+      "titleHighlight": "悄然改变。",
+      "body": "Literal Storyboard 是一款持久奇幻 RPG，您的每个抉择都会留下痕迹。生成世界、塑造角色、招募伙伴、周旋于阵营政治之间，并承担一切后果。AI 创造可能；游戏引擎决定真正发生之事。",
+      "continue": "▶ 继续冒险",
+      "begin": "✦ 开启新战役",
+      "myCampaigns": "我的战役",
+      "creator": "冒险创建器",
+      "badges": {
+        "checks": "🎲 确定性检定",
+        "memory": "🧠 持久的 NPC 记忆",
+        "saves": "💾 本地优先存档",
+        "models": "🌐 OpenRouter 模型"
+      },
+      "card": {
+        "inProgress": "战役进行中",
+        "noCampaign": "暂无战役",
+        "chapter": "章节",
+        "level": "等级",
+        "location": "地点",
+        "playtime": "游戏时长",
+        "activeLeads": "当前线索",
+        "lastPlayed": "上次游玩于 {{date}}",
+        "resume": "继续",
+        "manage": "管理",
+        "firstWorld": "您的第一个世界正在等候。",
+        "firstWorldBody": "选择模板、生成区域、挑选背景与职业，再结识您的第一位伙伴。大约只需一分钟。",
+        "createCampaign": "创建战役",
+        "tonightsWorld": "今夜的世界",
+        "notGenerated": "尚未生成的王国"
+      }
+    },
+    "section": {
+      "title": "游戏中心",
+      "subtitle": "开启、继续或打造一场活世界冒险所需的一切尽在此处。",
+      "signedIn": "已在本机以 {{name}} 身份登录"
+    },
+    "actions": {
+      "new": {
+        "title": "新战役",
+        "body": "从精选模板生成世界并创建角色。",
+        "cta": "创建 →"
+      },
+      "campaigns": {
+        "title": "我的战役",
+        "body": "加载、重命名、复制、导出、归档或删除已保存的世界。",
+        "cta": "管理 →"
+      },
+      "creator": {
+        "title": "冒险创建器",
+        "body": "定义您自己的前提、传说、限制与起点。",
+        "cta": "构建 →"
+      },
+      "codex": {
+        "title": "活体图鉴",
+        "body": "阅读最新战役中的发现、阵营、生物与传说。",
+        "bodyEmpty": "加载一场战役，阅读其逐步揭示的图鉴。",
+        "cta": "打开 →"
+      },
+      "achievements": {
+        "title": "成就",
+        "body": "追踪发现、关系、战斗与战役结局。",
+        "cta": "查看 →"
+      }
+    },
+    "recent": {
+      "title": "近期冒险",
+      "subtitle": "您最近游玩的战役，最新在前。",
+      "viewAll": "查看全部 →",
+      "leads": "{{count}} 条线索",
+      "meta": "{{world}} · 第 {{chapter}} 章 · 等级 {{level}}",
+      "withCompanions": " · 与 {{names}} 同行",
+      "continue": "继续"
+    },
+    "pillars": {
+      "title": "这不是您旁观的故事，而是您亲手改变的世界。",
+      "world": {
+        "title": "活的世界",
+        "body": "阵营争夺领地，道路愈发险恶，聚落会记得您做过什么。每一次变动都会被记录并持久保存。"
+      },
+      "memory": {
+        "title": "拥有记忆的角色",
+        "body": "NPC 维系着六维关系——信任、好感、敬意、忠诚、恐惧与敌意——并会记住重要之事。"
+      },
+      "engine": {
+        "title": "引擎作出裁定",
+        "body": "技能检定、战斗、战利品与任务结果皆具确定性。AI 书写场景，却无法改写规则。"
+      },
+      "persistence": {
+        "title": "持久流传的故事",
+        "body": "战役会自动保存为带版本的本地快照。关闭标签页，下次仍可从停下的地方继续。"
+      }
+    },
+    "closing": {
+      "title": "引擎是裁判，AI 是说书人。",
+      "body": "每次检定都使用带种子的 d20，加上您的属性与技能修正。AI 智能体负责场景行文、对话、传说与任务建议——一切内容都须先通过战役登记表校验，方可触及游戏状态。即便模型宕机，游戏仍会继续。",
+      "start": "开始一场战役",
+      "aiAccessibility": "AI 与无障碍"
+    }
+  },
+  "game": {
+    "world": "世界",
+    "story": "故事",
+    "character": "角色",
+    "party": "队伍",
+    "quests": "任务",
+    "inventory": "物品栏",
+    "journal": "日志",
+    "codex": "图鉴",
+    "map": "地图",
+    "combat": "战斗",
+    "notFoundTitle": "此路不在地图之上。",
+    "notFoundBody": "您寻找的页面并不存在，或战役链接不完整。",
+    "backToHub": "返回游戏中心"
+  },
+  "notFound": {
+    "title": "此路不在地图之上。",
+    "body": "您寻找的页面并不存在，或战役链接不完整。",
+    "back": "返回游戏中心"
+  }
+}

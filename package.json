@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "i18n:validate": "node scripts/validate-i18n.mjs"
   },
   "dependencies": {
     "@aws-amplify/ui-react": "^6.15.5",

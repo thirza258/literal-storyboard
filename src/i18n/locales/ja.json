@@ -1,0 +1,711 @@
+{
+  "common": {
+    "brand": "\\u30EA\\u30C8\\u30E9\\u30EA\\u30FC\\u30C9\\u30B9\\u30C8\\u30EC\\u30C3\\u30AF\\u30C9",
+    "brandTagline": "AI-Powered Living-World RPG",
+    "gameAgent": "\\u30A2\\u30A4\\u30EC\\u30FC\\u30F3\\u30B2\\u30FC\\u30C1\\u30F3",
+    "livingWorldRpg": "\\u30EA\\u30D3\\u30CB\\u30F3\\u30B0\\u30EB \\u30EA\\u30F3\\u30B8\\u30EA\\u30B9\\u30C8",
+    "loading": "\\u8BC1\\u5269\\u4E2D\\u3042\\u308A",
+    "close": "\\u5938\\u308B",
+    "cancel": "\\u30AB\\u30F3\\u30C4",
+    "save": "\\u4FDD\\u5BB9",
+    "continue": "\\u79C0\\u884C",
+    "create": "\\u5F37\\u5907",
+    "manage": "\\u7BAA\\u7DED",
+    "open": "\\u6E2D\\u3064",
+    "view": "\\u8868\\u793A",
+    "resume": "\\u505C\\u6642",
+    "selected": "\\u91CA\\u90FD\\u5F8C",
+    "back": "\\u624E\\u308A",
+    "backToTop": "\\u30D7\\u30E9\\u30FC\\u304A\\u30D7\\u5BD2\\u3081",
+    "returnToHub": "\\u30B0\\u30E4\\u30F3\\u30%85\\u308C\\u308B\\u30%8B\\u30%8A",
+    "privacyPolicy": "\\u30D7\\u30EA\\u30EA\\u30F3\\u30D4\\u30F3\\u30B1\\u30F3",
+    "termsOfService": "\\u7523\\u7%92%E8%A8%82%E7%95%8C%E5%BE%8C",
+    "about": "\\u3042\\u308A\\u307E",
+    "profile": "\\u30D7%E3%83%AC%E3%83%93%E3%83%8E%E3%83%B3",
+    "achievements": "\\u5F18\\u5290",
+    "settings": "\\u8A8C\\u7A0",
+    "level": "\\u30EA\\u30A4",
+    "chapter": "\\u7AE1",
+    "location": "\\u57CE\\u5764",
+    "playtime": "\\u30D7\\u30EA\\u30EA\\u30C8",
+    "days": "\\u65E5",
+    "allies": "\\u540C\\u5F8C",
+    "enemies": "\\u5F8C\\u5F8C",
+    "companion": "\\u591A%E4%BA%BA",
+    "lastUpdated": "\\u65E6\\u5B89\\u665a",
+    "startQuest": "\\u30AF\\u30EC\\u30C6\\u30C4\\u3055\\u308F\\u3044",
+    "playQuest": "\\u30AF\\u30EC\\u30C4\\u30AF\\u30%",
+    "mainMenu": "\\u30E1\\u30%F3%E3%83%87%E3%83%B3%E3%82%EF%E3%83%88",
+    "returnToRealm": "\\u9996%E9%9B%BB%E5%80%86%E8%A8%88\\u30%99\\u30%88\\u30%8B",
+    "noCampaign": "\\u30AB\\u30F3%E3%83%94%E3%83%B3%E3%82%9F",
+    "campaignInProgress": "\\u30AB\\u30F3\\u30%8B%E3%83%94\\u30%83\\u30%8F",
+    "signedInAs": "ローカルで {{name}} としてサインイン中",
+    "continueAdventure": "\\uE5\\u86\\uF7\\u9001\\u3042\\u308C\\u308B",
+    "beginCampaign": "\\u65B0\\u3044\\u308A\\u30%F3\\u30%87\\u30%5b\\u30%5d\\u30%68\\u30%64\\u30%64\\u30%68\\u30%64",
+    "myCampaigns": "\\u30%",
+    "adventureCreator": "\\u30A2\\u30%C9%E3%83%89%E3%83%88\\u30%AA\\u30%F3%E3%83%88%E3%82%9F%E3%82%93",
+    "newCampaign": "\\u65B0%E7%A6%BB\\u30%AB\\u3%21%",
+    "gameHub": "\\u30%B0\\u30%8A\\u3%21\\u30%5c\\u30%"
+  },
+  "nav": {
+    "about": "\\u3042\\u308A\\u307E",
+    "playQuest": "\\u30AF\\u30EC\\u30C4\\u30AF\\u30%",
+    "creator": "\\u30%",
+    "settings": "\\u8A8C\\u7A0",
+    "achievements": "\\u5F18\\u5290",
+    "profile": "\\u30D7%E3%83%AC%E3%83%93%E3%83%8E%E3%83%B3",
+    "aiAgents": "AI Agents",
+    "simulator": "Simulator",
+    "lore": "Lore",
+    "howToPlay": "How to Play",
+    "hub": "Hub",
+    "campaigns": "Campaigns",
+    "new": "New",
+    "mainNavigation": "Main navigation",
+    "footerNavigation": "Footer navigation",
+    "mobileNavigation": "Mobile navigation"
+  },
+  "footer": {
+    "startQuest": "\\u30AF\\u30EC\\u30C6\\u30C4\\u3055\\u308F\\u3044",
+    "backToTop": "\\u30D7\\u30E9\\u30FC\\u304A\\u30D7\\u5BD2\\u3081",
+    "tagline": "An innovative AI game agent RPG combining OpenRouter, Google Gemini 3.7 Flash storytelling, real-time sentiment analysis, and procedural fantasy map generation.",
+    "hackathon": "Created for the AWS Game Builder Hackathon.",
+    "quickNavigation": "Quick Navigation",
+    "agentSandbox": "AI Agent Sandbox",
+    "agentArchitecture": "Agent Architecture",
+    "eldoriaLore": "Eldoria Lore",
+    "aboutProject": "About Project",
+    "resources": "Open Source & APIs",
+    "githubRepo": "GitHub Repository",
+    "openrouter": "OpenRouter AI",
+    "awsAmplify": "AWS Amplify",
+    "copyright": "© {{year}} Literal Storyboard Team. Distributed under MIT License. · Privacy Policy · Terms of Service · This project is under nevatal.id for educational purposes.",
+    "kingdom": "Kingdom of Eldoria",
+    "educational": "Literal Storyboard · an educational AI narrative experiment by Nevatal.",
+    "disclaimer": "This is a fictional, educational game. AI-generated content is reviewed by the deterministic game engine; campaigns and saves are stored locally in your browser. No account or cloud sync is required."
+  },
+  "landing": {
+    "meta": {
+      "title": "Literal Storyboard — AI Fantasy Game Agent & Interactive Storytelling RPG",
+      "description": "Experience autonomous AI storytelling in Eldoria. Dynamic Gemini-powered game agents generate story beats, paint living scene backgrounds, and judge player morality via tone sentiment mechanics."
+    },
+    "hero": {
+      "pillars": {
+        "storyBeats": "AI Story Beats",
+        "storyBeatsModel": "Gemini 3.7 Flash",
+        "scenePainter": "Scene Painter",
+        "scenePainterModel": "Nano Banana 2",
+        "sentimentArbiter": "Sentiment Arbiter",
+        "sentimentArbiterModel": "Allies vs Enemies"
+      },
+      "preview": {
+        "agentLabel": "Eldoria Realm Agent v1.0",
+        "liveSimulator": "Live Simulator",
+        "cityBadge": "📍 Oakhaven City",
+        "npcBadge": "NPC: Guard Captain",
+        "playerToken": "Your Traveller",
+        "leadingBy": "Leading by +{{margin}} Allies",
+        "quote": "\"Speak plain, traveller. Malakar's agents lurk behind every shadow in this harbor.\"",
+        "tugOfWar": "Tug of War (+{{margin}} to Win)",
+        "arbiterQuote": "AI Sentiment Arbiter: \"Your words showed reverence to Eldoria's laws.\""
+      },
+      "metrics": {
+        "cartographyValue": "100%",
+        "cartographyLabel": "Procedural Cartography",
+        "storyEngineValue": "Gemini 3.7",
+        "storyEngineLabel": "Flash Story Engine",
+        "sentimentValue": "< 500ms",
+        "sentimentLabel": "Sentiment Analysis",
+        "setupValue": "Zero Setup",
+        "setupLabel": "Free Offline & Online"
+      },
+      "badge": "AWS Game Builder Hackathon",
+      "poweredBy": "Powered by Gemini 3.7 Flash & OpenRouter",
+      "titleLine1": "LITERAL",
+      "titleLine2": "STORYBOARD",
+      "subtitle": "Step into Eldoria, a living realm where autonomous AI agents weave reactive narrative beats, paint dynamically generated scenery, and weigh the moral tone of your words to crown heroes or forge enemies.",
+      "ctaEmbark": "Embark on Quest",
+      "ctaSimulator": "Try Agent Simulator",
+      "ctaLore": "Explore Lore ↓",
+      "statusLive": "Live AI Engine Active (OpenRouter Connected)",
+      "statusOffline": "Instant Playable Mode Ready (Offline High-Fantasy Engine)"
+    },
+    "simulator": {
+      "scenarios": {
+        "dareth": {
+          "location": "\\u57CE\\u5764",
+          "options": {
+            "one": {
+              "text": "The King has not abandoned Eldoria; four champions march on Shadowmoor as we speak to reclaim what was stolen.",
+              "reason": "Dareth's eyes light up with renewed hope. He slides a mug across the table and vows his village's allegiance."
+            },
+            "two": {
+              "text": "Keep your meager grains if you must, coward. When Malakar's wraiths arrive, your coin won't save you.",
+              "reason": "Dareth scowls deeply and gestures toward the door. The tavern patrons turn their backs in bitter anger."
+            },
+            "three": {
+              "text": "I ask only for passage and shelter. Whatever fate befalls the crown, your hospitality will be remembered.",
+              "reason": "Dareth nods cautiously, appreciating your calm respect. He shares whispers about a hidden mountain pass."
+            }
+          },
+          "npc": "Dareth",
+          "role": "Tavern Keeper",
+          "beat": "Dareth wipes down a scarred oak counter as you step inside out of the twilight. Whispers cease among the patron guards.",
+          "question": "They say King Alden's knights fled the fortress with their tails between their legs. Why should we risk our harvest for an empty throne?"
+        },
+        "valen": {
+          "location": "\\u57CE\\u5764",
+          "options": {
+            "one": {
+              "text": "The Shadowmoor corruption is already poisoning the eastern wells. Stand with us, Captain, and we will break his vanguard together.",
+              "reason": "Valen pounds his fist onto the table with conviction. He pledges fifty heavy cavalry to your cause."
+            },
+            "two": {
+              "text": "If your men tremble at shadows, perhaps Eldoria needs real soldiers guarding its borders.",
+              "reason": "Valen's jaw tightens. He orders his guards to escort you off the ramparts into the cold rain."
+            },
+            "three": {
+              "text": "I bring no army, only the truth: every hour we delay, the Emerald Crown feeds Malakar's dark ritual.",
+              "reason": "Valen listens intently and offers his master scout to guide you through the perilous crags."
+            }
+          },
+          "npc": "Captain Valen",
+          "role": "Garrison Commander",
+          "beat": "Iron torches illuminate the high hall. Valen stands over a war map studded with black iron markers.",
+          "question": "We hold the western pass, but my men grow weary of phantom alarms. What proof have you that the sorcerer moves toward our gates?"
+        },
+        "lyra": {
+          "location": "\\u57CE\\u5764",
+          "options": {
+            "one": {
+              "text": "We seek not glory, but peace for those who cannot defend themselves against the dark.",
+              "reason": "Lyra smiles softly and hands you a vial of luminous elder-salve to ward off shadow curses."
+            },
+            "two": {
+              "text": "Stay out of my way, old witch. I don't need your riddles or your superstitions.",
+              "reason": "Lyra vanishes behind heavy curtains. A chilling draft snuffs out your lantern in the street."
+            },
+            "three": {
+              "text": "Every perilous journey requires caution. Will you share the secrets of the Silverwood mist?",
+              "reason": "Impressed by your humility, Lyra marks the safe forest ley lines onto your map."
+            }
+          },
+          "npc": "Lyra the Herbalist",
+          "role": "Forest Mystic",
+          "beat": "Baskets of dried nightshade and silverfern hang from low wooden eaves. Lyra tends a simmering brass cauldron.",
+          "question": "Traveller, the road ahead is fraught with cursed mist. Many who seek glory leave only their bones behind."
+        }
+      },
+      "badge": "Live Agent Sandbox",
+      "titleBefore": "Experience the ",
+      "titleHighlight": "AI Game Agent",
+      "subtitle": "Try a dialogue exchange with an Eldorian inhabitant below. Choose your words carefully — our AI Sentiment Arbiter evaluates the morality and tone of your reply in real time.",
+      "encounterWith": "Encounter with {{npc}}",
+      "asks": "{{npc}} asks:",
+      "selectResponse": "Select your response:",
+      "allyGained": "🤝 ALLY GAINED (+1)",
+      "enemyCreated": "⚔️ ENEMY CREATED (+1)",
+      "verdict": "AI Sentiment Verdict"
+    },
+    "pillars": {
+      "engine1": {
+        "eyebrow": "Engine 01",
+        "title": "AI Storyteller Agent",
+        "description": "Powered by Google Gemini 3.7 Flash via OpenRouter. Formulates contextual narrative beats and reactive character dialogue for every procedural settlement.",
+        "footer": "JSON-Schema Strict Outputs"
+      },
+      "engine2": {
+        "eyebrow": "Engine 02",
+        "title": "Scene Painter Agent",
+        "description": "Synthesizes custom 16:9 scenic artwork dynamically for each story beat using Gemini 3.1 Flash Lite Image, rendering breathtaking vistas that fade in as you read.",
+        "footer": "16:9 Real-time Generation"
+      },
+      "engine3": {
+        "eyebrow": "Engine 03",
+        "title": "Sentiment Arbiter",
+        "description": "Analyzes semantic nuance and player tone. Compassion and chivalry rally townsfolk (+1 Ally), while callous greed sows distrust (+1 Enemy), maintaining a dynamic tug-of-war.",
+        "footer": "Tug of War Morality (+3 Win)"
+      },
+      "engine4": {
+        "eyebrow": "Engine 04",
+        "title": "Procedural Map Engine",
+        "description": "Integrated with the Fantasy Map Generator. Computes coordinate-relative paths and city milestones so campaigns scale seamlessly across any display size.",
+        "footer": "8–32 Dynamic City Routes"
+      },
+      "badge": "Agentic Architecture",
+      "titleBefore": "The Four Pillars of ",
+      "titleHighlight": "Literal Storyboard",
+      "subtitle": "Engineered with specialized AI agents and procedural subsystems to craft an infinitely replayable, narrative-driven fantasy experience."
+    },
+    "lore": {
+      "companions": {
+        "roderick": {
+          "name": "Sir Roderick",
+          "title": "The Paragon Knight",
+          "role": "Swordsman of the Vanguard",
+          "bio": "First knight of Eldoria's royal guard. His unbreakable code of honour and mastery of the blade inspired the realm during the siege of Highspire.",
+          "quote": "My blade answers only to justice and the true Crown.",
+          "trait": "+Valour & Chivalry"
+        },
+        "elysia": {
+          "name": "Elysia",
+          "title": "The Elven Archer",
+          "role": "Scout of the Whispering Glade",
+          "bio": "Guardian of the elder forests whose arrows never miss their mark. She can read tracks across ancient stone and senses Malakar's foul sorcery in the wind.",
+          "quote": "The trees remember the Crown's light. We shall restore it.",
+          "trait": "+Wildcraft & Perception"
+        },
+        "thrain": {
+          "name": "Thrain",
+          "title": "The Iron Dwarf",
+          "role": "Berserker & Master Smith",
+          "bio": "Veteran warrior of the Deepcrag Halls. Carrying an ancestral runic battleaxe and indomitable grit, he fears neither beast nor shadow-sorcerer.",
+          "quote": "Let Malakar hide in the dark! My axe sparks bright enough!",
+          "trait": "+Tenacity & Fortitude"
+        },
+        "soraya": {
+          "name": "Soraya",
+          "title": "The Astral Arcanist",
+          "role": "Scholar of Ancient Ley Spells",
+          "bio": "Weaver of celestial light and purification wards. Her deep knowledge of forbidden glyphs holds the key to piercing Malakar's dark fortress.",
+          "quote": "Magic is neither cruel nor kind; it is the truth of our will.",
+          "trait": "+Arcana & Purification"
+        }
+      },
+      "badge": "Chronicles of the Realm",
+      "titleBefore": "The Legend of ",
+      "titleHighlight": "Eldoria",
+      "subtitle": "The ancient peace upheld by the divine Emerald Crown lies shattered. The sorcerer Malakar has stolen the relic into the blighted Shadowmoor. Four legendary champions ride forth — and you follow in their wake."
+    },
+    "embark": {
+      "routeOptions": {
+        "8": "8 Cities — Quick Skirmish (~5 mins)",
+        "12": "12 Cities — Standard Quest (~10 mins)",
+        "16": "16 Cities — Extended Campaign (~15 mins)",
+        "24": "24 Cities — Epic Odyssey (~25 mins)",
+        "32": "32 Cities — Grand Realm Saga (~35 mins)"
+      },
+      "badge": "Interactive Game Launcher",
+      "titleBefore": "Embark on Your ",
+      "titleHighlight": "Journey",
+      "subtitle": "Prepare your traveller, configure the route length across Eldoria, and ride out into the story.",
+      "nameLabel": "Traveller Name or Title",
+      "namePlaceholder": "e.g. Aedan the Just, Lyanna of Oakhaven",
+      "nameError": "Please enter a name for your traveller.",
+      "companionLabel": "Select Your Companion Archetype",
+      "routeLabel": "Cities on the Route (8–32)",
+      "victoryTitle": "Victory Condition",
+      "victoryBody": "Reach +{{margin}} Allies ahead of Enemies to restore the Emerald Crown. If enemies lead by {{margin}}, the realm falls.",
+      "offlineTitle": "Play Offline or Free:",
+      "offlineBody": "You are ready to play with bundled stories and high-definition fantasy artwork! To enable live generative AI storytelling and scene painting, add a VITE_OPENROUTER_API_KEY to .env.",
+      "submit": "Launch Quest & Begin Adventure"
+    },
+    "howToPlay": {
+      "steps": {
+        "one": {
+          "title": "Roll & Traverse",
+          "body": "Roll the dice (1–6) on your turn to walk your party token city by city across the procedurally generated fantasy map."
+        },
+        "two": {
+          "title": "Encounter NPCs",
+          "body": "Enter visual-novel mode upon arrival. Inhabitants share local lore, rumors of Malakar, and pose moral questions."
+        },
+        "three": {
+          "title": "Speak Wisely",
+          "body": "Choose your response. The AI Sentiment Arbiter evaluates your ethical tone — supportive words win allies, cruelty makes enemies."
+        },
+        "four": {
+          "title": "Lead by 3 to Win",
+          "body": "Maintain a +3 Ally margin to rally the realm and reclaim the Emerald Crown. Fall behind by 3 and the realm turns away."
+        }
+      },
+      "badge": "Game Loop",
+      "titleBefore": "How to Play ",
+      "titleHighlight": "Literal Storyboard",
+      "subtitle": "A frictionless turn-based adventure blending classic board mechanics with generative AI storytelling."
+    },
+    "tech": {
+      "stack": {
+        "react": {
+          "name": "React 19",
+          "role": "UI Framework"
+        },
+        "typescript": {
+          "name": "TypeScript",
+          "role": "Type Safety"
+        },
+        "vite": {
+          "name": "Vite 8",
+          "role": "Build Tooling"
+        },
+        "tailwind": {
+          "name": "Tailwind CSS 4",
+          "role": "Design System"
+        },
+        "gemini": {
+          "name": "Gemini 3.7",
+          "role": "Story AI Model"
+        },
+        "openrouter": {
+          "name": "OpenRouter",
+          "role": "Multi-Model API"
+        },
+        "amplify": {
+          "name": "AWS Amplify",
+          "role": "Cloud Hosting"
+        },
+        "mapGenerator": {
+          "name": "Map Generator",
+          "role": "Procedural Engine"
+        },
+        "nanoBanana": {
+          "name": "Nano Banana",
+          "role": "Scene Synthesis"
+        },
+        "jsonSchema": {
+          "name": "JSON Schema",
+          "role": "Structured AI"
+        },
+        "docker": {
+          "name": "Docker",
+          "role": "Containerized"
+        },
+        "reactRouter": {
+          "name": "React Router 7",
+          "role": "Client Routing"
+        }
+      },
+      "badge": "Modern Tech Foundation",
+      "titleBefore": "Built with ",
+      "titleHighlight": "State of the Art",
+      "titleAfter": " Tools",
+      "subtitle": "A high-performance web architecture optimized for rapid inference, responsive cartography, and scalable cloud deployment."
+    },
+    "faq": {
+      "items": {
+        "what": {
+          "question": "What is Literal Storyboard?",
+          "answer": "Literal Storyboard is an autonomous AI Game Agent and interactive fantasy RPG created for the AWS Game Builder Hackathon. It orchestrates dynamic story beats, real-time visual scene generation, procedural cartography, and sentiment-based diplomacy mechanics."
+        },
+        "how": {
+          "question": "How does the AI Game Agent & Sentiment Mechanic work?",
+          "answer": "Every city you visit on the procedural route generates a fresh narrative beat and moral dilemma powered by Google Gemini 3.7 Flash. When you respond, the Sentiment Arbiter agent evaluates the semantic tone and morality of your words: supportive, kind, and brave answers win Allies (+1), while hostile or cynical responses create Enemies (+1). Leading by 3 allies wins the realm; falling behind by 3 allies causes Eldoria to turn away."
+        },
+        "apiKey": {
+          "question": "Do I need an OpenRouter API key to play?",
+          "answer": "No! Literal Storyboard is fully playable out of the box without any API key. The game automatically falls back to curated high-fantasy story arcs and bundled artwork. Adding an OpenRouter key to your .env unlocks infinite live generative stories and dynamically painted 16:9 scene backgrounds."
+        },
+        "swapModels": {
+          "question": "Can I swap the underlying AI models?",
+          "answer": "Yes! Literal Storyboard features a pluggable architecture via OpenRouter. You can point the story generation, sentiment arbiter, and scene painter to any model on OpenRouter (such as Claude Haiku 4.5, GPT-5.4-mini, or Flux.2) simply by updating src/ai_handler/models.ts."
+        },
+        "tech": {
+          "question": "What technologies power this project?",
+          "answer": "The project is built with React 19, TypeScript, Vite 8, Tailwind CSS v4, AWS Amplify hosting, OpenRouter API (Gemini 3.7 Flash & Gemini 3.1 Flash Lite Image), and the Fantasy Map Generator procedural engine."
+        }
+      },
+      "badge": "Questions & Answers",
+      "titleBefore": "Frequently Asked ",
+      "titleHighlight": "Questions"
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "About Literal Storyboard — Engine & AI Architecture",
+      "description": "How Literal Storyboard combines a seeded procedural world, a deterministic RPG engine, persistent local saves, and validated AI narrative agents."
+    },
+    "productPrinciple": {
+      "pillars": {
+        "possibilities": {
+          "title": "AI creates possibilities",
+          "body": "The Narrative Director assembles tiered context, routes role-specific tasks, validates structured responses, and keeps prose consistent with the canonical registry."
+        },
+        "engineDecides": {
+          "title": "The engine decides",
+          "body": "Effects proposed by an agent are checked against registered items, quests, locations, factions, and numeric limits. Invalid effects are rejected, not silently applied."
+        },
+        "worldPersists": {
+          "title": "The world persists",
+          "body": "Every consequential action is an engine event. Events advance quests, relationships, factions, and the chronicle, then autosave a versioned snapshot."
+        }
+      },
+      "title": "The product principle"
+    },
+    "whatYouCanDo": {
+      "features": {
+        "worlds": {
+          "title": "Seeded living worlds",
+          "body": "Regions, biomes, settlements, roads, factions, NPCs, shops, secrets, and quests are generated from a reproducible seed and validated as one connected world."
+        },
+        "engine": {
+          "title": "Deterministic engine",
+          "body": "d20 checks, combat, loot, economy, crafting, quest progress, and endings are resolved by the engine. AI prose cannot rewrite a roll."
+        },
+        "memory": {
+          "title": "Characters with memory",
+          "body": "Every important NPC tracks trust, affection, respect, loyalty, fear, and rivalry, plus memories that are retrieved by relevance, recency, and importance."
+        },
+        "factions": {
+          "title": "Faction simulation",
+          "body": "Factions gain and lose power, take territory, escalate rivalries, issue contracts, and change leaders as in-world days pass."
+        },
+        "parties": {
+          "title": "Parties & progression",
+          "body": "Recruit companions, manage an active party and reserve roster, spend attribute and skill points, craft gear, and fight turn-based battles."
+        },
+        "consequences": {
+          "title": "Persistent consequences",
+          "body": "A world chronicle, living codex, quest journal, relationship changes, map notes, and multiple endings keep the campaign's history legible."
+        },
+        "persistence": {
+          "title": "Local-first persistence",
+          "body": "Versioned campaign snapshots, manual save slots, automatic backups, import/export, conflict detection, and IndexedDB artwork caching."
+        },
+        "offline": {
+          "title": "Playable without AI",
+          "body": "Bundled prose, deterministic encounters, offline art, and a complete rules engine keep every campaign playable if a model or key is unavailable."
+        }
+      },
+      "title": "What you can do"
+    },
+    "howATurnWorks": {
+      "steps": {
+        "one": "The player takes a validated action: travel, talk, investigate, fight, craft, use an item, or pursue a quest.",
+        "two": "The engine resolves checks, costs, effects, combat, relationships, and quest progress. Save snapshots are updated.",
+        "three": "The Narrative Director builds immediate, local, campaign, historical, and canonical context, then routes the scene to the story, dialogue, world, quest, or summary model role.",
+        "four": "Structured AI output is schema-validated. Choice IDs must match engine-registered options; lore must stay within the world registry; invalid effects are discarded.",
+        "five": "The validated prose is presented while the mechanical outcome remains exactly what the engine decided."
+      },
+      "title": "How a turn works"
+    },
+    "technology": {
+      "title": "Technology",
+      "note": "Campaigns and settings live in localStorage; generated artwork lives in IndexedDB. There is no required account or cloud backend for local play. AI requests go directly from the browser to OpenRouter when a key is configured and AI generation is enabled."
+    },
+    "cartography": {
+      "title": "Cartography & simulation",
+      "body": "World geography is generated deterministically from a seed. The renderer draws a parchment-style map with region washes, terrain clusters, rivers, roads, fog of war, faction overlays, quest markers, danger indicators, and player notes. The travel graph is validated for symmetry and connectivity. Factions simulate turns as in-world days pass, and every territorial or political change is recorded in the world chronicle."
+    },
+    "acknowledgements": {
+      "title": "Acknowledgements",
+      "body": "Thanks to OpenRouter for model routing; the Google Gemini model family for text and image generation; the original AWS Game Builder Hackathon community; and the open-source React, Vite, Tailwind, Zustand, Vitest, and Playwright ecosystems. The game's fictional worlds and cultures are generated content, not depictions of real places or peoples."
+    },
+    "returnToHub": "\\u30B0\\u30E4\\u30F3\\u30%85\\u308C\\u308B\\u30%8B\\u30%8A",
+    "eyebrow": "About the project",
+    "title": "Literal Storyboard",
+    "intro": "An AI-powered living-world RPG where every decision changes the story. The project began at the AWS Game Builder Hackathon as a dice-and-dialogue prototype. It has since evolved into a persistent, modular RPG: procedural worlds, faction politics, companion relationships, turn-based combat, and a deterministic engine underneath an AI narrative layer.",
+    "createCampaign": "Create a campaign"
+  },
+  "legal": {
+    "meta": {
+      "privacyTitle": "Privacy Policy — Literal Storyboard",
+      "privacyDescription": "How Literal Storyboard stores campaign data locally and processes AI requests through OpenRouter.",
+      "termsTitle": "Terms of Service — Literal Storyboard",
+      "termsDescription": "Terms for using Literal Storyboard, a local-first AI-assisted fantasy RPG."
+    },
+    "lastUpdated": "最終更新日: {{date}}",
+    "tabs": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "privacy": {
+      "s1": {
+        "title": "1. Local-first campaign data",
+        "p1": "Literal Storyboard is a local-first browser game. Campaigns, characters, quests, relationships, world state, settings, save slots, and backups are stored in your browser's localStorage. Generated artwork is stored in IndexedDB. No account is created, and the application does not upload your campaign to a server operated by this project.",
+        "p2": "Because saves are local, clearing site data, using a private window, changing browsers, or changing devices will not carry your campaigns across. Use the export feature in My Campaigns to keep a portable backup."
+      },
+      "s2": {
+        "links": {
+          "privacy": "OpenRouter Privacy Policy →",
+          "terms": "OpenRouter Terms of Service →"
+        },
+        "title": "2. AI processing through OpenRouter",
+        "p1": "When AI generation is enabled and an OpenRouter key is configured, the application sends a compact scene context to OpenRouter. Depending on the task, that context can include the player's chosen action or free-text line, current location and world facts, relevant NPC profiles and memories, active quest text, recent chronicle entries, and your content boundaries. It does not include an account identity, because none exists.",
+        "p2": "Image prompts are also sent to OpenRouter for scene backgrounds and portraits when artwork generation is enabled. OpenRouter routes requests to the selected model providers; those providers' retention and training policies are governed by their own terms. Review:",
+        "p3": "You can disable narrative AI or artwork generation in Settings, or per campaign at creation. With AI disabled, the game uses bundled engine content and makes no OpenRouter requests."
+      },
+      "s3": {
+        "title": "3. Your controls and retention",
+        "p1": "You control local data through the campaign manager: rename, duplicate, export, archive, delete campaigns, load or delete save slots, and overwrite conflicting versions. Deleting a campaign removes its primary snapshot, slots, and automatic backups from this browser. Clearing site data removes settings and cached artwork.",
+        "p2": "The application keeps no server-side copy and cannot recover a campaign you delete locally. Export is the only supported way to move a campaign between browsers or devices."
+      },
+      "s4": {
+        "title": "4. Third-party resources",
+        "p1": "This deployment loads fonts from Google Fonts and may include third-party advertising scripts (for example Google AdSense or Infolinks). Those services may receive your IP address, device and browser information, and cookie or similar identifiers under their own privacy policies. You can block them with a browser extension or content blocker; the game itself does not depend on advertising scripts to run."
+      },
+      "s5": {
+        "title": "5. Children and sensitive content",
+        "p1": "The game is a fictional fantasy experience intended for a general audience. AI content is constrained by your content boundaries, but generated text can still be unexpected or inaccurate. Parental supervision is recommended for younger players. Do not submit personal, sensitive, or confidential information in free-text fields, since that text may be sent to an AI provider when AI is enabled."
+      },
+      "s6": {
+        "title": "6. Contact",
+        "p1": "Questions about this policy or this deployment can be sent to nevatalapp@gmail.com."
+      }
+    },
+    "terms": {
+      "s1": {
+        "title": "1. Acceptance",
+        "p1": "By using Literal Storyboard, you agree to these Terms of Service. If you do not agree, discontinue use of the application."
+      },
+      "s2": {
+        "title": "2. The service",
+        "p1": "Literal Storyboard is an educational, local-first fantasy role-playing game. The deterministic game engine controls rules, checks, combat, economy, quests, relationships, and endings. AI models may generate narrative prose, dialogue, lore, quest proposals, and artwork. AI output is fiction and may be incorrect, inconsistent, or surprising; it is not advice, factual information, or a promise about game state."
+      },
+      "s3": {
+        "title": "3. Acceptable use",
+        "p1": "You agree not to use the application to submit unlawful, abusive, harassing, or harmful content; to attempt to extract credentials or private data; to abuse AI endpoints; or to interfere with other users' access. If you supply an OpenRouter API key, you are responsible for its security, spend limits, and compliance with OpenRouter's terms."
+      },
+      "s4": {
+        "title": "4. Saves, backups, and availability",
+        "p1": "Campaigns are stored in your browser. You are responsible for exporting backups you care about. The project does not guarantee that localStorage, IndexedDB, a browser update, or a deployment change will preserve local data. Save migrations and backups are provided as best-effort safeguards, not a data recovery service."
+      },
+      "s5": {
+        "title": "5. AI providers",
+        "p1": "AI-assisted features are also subject to the OpenRouter Terms of Service. Model availability, pricing, and behavior can change independently of this project. When models are unavailable, the game falls back to bundled content and remains playable."
+      },
+      "s6": {
+        "title": "6. Disclaimer and limitation",
+        "p1": "The application is provided \"AS IS\" and \"AS AVAILABLE\" under the MIT License, without warranties of any kind. To the maximum extent permitted by law, the project maintainers are not liable for lost campaign data, interrupted play, model-generated content, third-party service failures, or any indirect or consequential damages arising from use of the application."
+      },
+      "s7": {
+        "title": "7. Intellectual property",
+        "p1": "The application's source code is available under the MIT License. Fictional worlds, characters, and generated content in a campaign belong to the experience you create with the tool. Third-party libraries, fonts, advertising scripts, and AI models remain subject to their own licenses and terms."
+      },
+      "s8": {
+        "title": "8. Changes and contact",
+        "p1": "These terms may be updated as the game evolves; the latest version is shown on this page. Questions can be sent to nevatalapp@gmail.com."
+      }
+    },
+    "eyebrow": "Legal",
+    "privacyTitle": "Privacy Policy",
+    "termsTitle": "Terms of Service",
+    "backToHub": "← Back to the Game Hub",
+    "footerNote": "Literal Storyboard · local-first fantasy RPG"
+  },
+  "hub": {
+    "meta": {
+      "title": "Literal Storyboard — AI-Powered Living-World RPG",
+      "description": "Create a character, generate a world, and play a persistent fantasy RPG where the deterministic engine controls the rules and AI brings the world to life."
+    },
+    "hero": {
+      "continue": "\\u79C0\\u884C",
+      "myCampaigns": "\\u30%",
+      "creator": "\\u30%",
+      "badges": {
+        "checks": "🎲 Deterministic checks",
+        "memory": "🧠 Persistent NPC memory",
+        "saves": "💾 Local-first saves",
+        "models": "🌐 OpenRouter models"
+      },
+      "card": {
+        "noCampaign": "\\u30AB\\u30F3%E3%83%94%E3%83%B3%E3%82%9F",
+        "chapter": "\\u7AE1",
+        "level": "\\u30EA\\u30A4",
+        "location": "\\u57CE\\u5764",
+        "playtime": "\\u30D7\\u30EA\\u30EA\\u30C8",
+        "resume": "\\u505C\\u6642",
+        "manage": "\\u7BAA\\u7DED",
+        "inProgress": "Campaign in progress",
+        "activeLeads": "Active leads",
+        "lastPlayed": "Last played {{date}}",
+        "firstWorld": "Your first world is waiting.",
+        "firstWorldBody": "Pick a template, generate a region, choose a background and class, and meet your first companion. It takes about a minute.",
+        "createCampaign": "Create a campaign",
+        "tonightsWorld": "Tonight's world",
+        "notGenerated": "A realm not yet generated"
+      },
+      "badge": "✦ AI-powered living-world RPG",
+      "titleBefore": "The realm is ",
+      "titleHighlight": "already changing.",
+      "body": "Literal Storyboard is a persistent fantasy RPG where every decision leaves a trace. Generate a world, build a character, recruit companions, navigate faction politics, and live with the consequences. The AI creates possibilities; the game engine determines what actually happens.",
+      "begin": "✦ Begin a New Campaign"
+    },
+    "section": {
+      "title": "Game Hub",
+      "subtitle": "Everything you need to start, resume, or build a living-world adventure.",
+      "signedIn": "Signed in locally as {{name}}"
+    },
+    "actions": {
+      "new": {
+        "title": "New Campaign",
+        "body": "Generate a world and create a character from a curated template.",
+        "cta": "Create →"
+      },
+      "campaigns": {
+        "title": "My Campaigns",
+        "body": "Load, rename, duplicate, export, archive, or delete saved worlds.",
+        "cta": "Manage →"
+      },
+      "creator": {
+        "title": "Adventure Creator",
+        "body": "Define your own premise, lore, restrictions, and starting point.",
+        "cta": "Build →"
+      },
+      "codex": {
+        "title": "Living Codex",
+        "body": "Read the latest campaign's discoveries, factions, creatures, and lore.",
+        "bodyEmpty": "Load a campaign to read its progressively revealed codex.",
+        "cta": "Open →"
+      },
+      "achievements": {
+        "title": "Achievements",
+        "body": "Track discoveries, relationships, battles, and campaign endings.",
+        "cta": "View →"
+      }
+    },
+    "recent": {
+      "continue": "\\u79C0\\u884C",
+      "title": "Recent adventures",
+      "subtitle": "Your last played campaigns, newest first.",
+      "viewAll": "View all →",
+      "leads": "{{count}} leads",
+      "meta": "{{world}} · Chapter {{chapter}} · Level {{level}}",
+      "withCompanions": " · with {{names}}"
+    },
+    "pillars": {
+      "world": {
+        "title": "A living world",
+        "body": "Factions take territory, roads grow dangerous, and settlements remember what you did. Every change is recorded and persisted."
+      },
+      "memory": {
+        "title": "Characters with memory",
+        "body": "NPCs keep six-dimensional relationships — trust, affection, respect, loyalty, fear, and rivalry — and recall what mattered."
+      },
+      "engine": {
+        "title": "The engine decides",
+        "body": "Skill checks, combat, loot, and quest outcomes are deterministic. AI writes the scene; it cannot rewrite the rules."
+      },
+      "persistence": {
+        "title": "A story that persists",
+        "body": "Campaigns autosave into versioned local snapshots. Close the tab and resume exactly where you stopped."
+      },
+      "title": "Not a story you watch. A world you change."
+    },
+    "closing": {
+      "title": "The engine is the referee. The AI is the storyteller.",
+      "body": "Every check uses a seeded d20 plus your attribute and skill modifiers. AI agents handle scene prose, dialogue, lore, and quest suggestions — all validated against the campaign registry before anything can touch game state. If the model goes down, the game keeps playing.",
+      "start": "Start a campaign",
+      "aiAccessibility": "AI & accessibility"
+    }
+  },
+  "game": {
+    "world": "World",
+    "story": "Story",
+    "character": "Character",
+    "party": "Party",
+    "quests": "Quests",
+    "inventory": "Inventory",
+    "journal": "Journal",
+    "codex": "Codex",
+    "map": "Map",
+    "combat": "Combat",
+    "notFoundTitle": "This road is not on the map.",
+    "notFoundBody": "The page you were looking for does not exist, or the campaign link is incomplete.",
+    "backToHub": "Return to the Game Hub"
+  },
+  "notFound": {
+    "back": "\\u624E\\u308A",
+    "title": "This road is not on the map.",
+    "body": "The page you were looking for does not exist, or the campaign link is incomplete."
+  }
+}
