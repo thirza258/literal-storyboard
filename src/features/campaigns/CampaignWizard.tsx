@@ -1,6 +1,8 @@
 import { useMemo, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { useNavigate } from "react-router-dom";
 import SEO from "../../components/SEO";
+import { useLocalizedPath } from "../../i18n/useLocalizedNavigation";
 import Button from "../../components/ui/Button";
 import Panel from "../../components/ui/Panel";
 import ProgressBar from "../../components/ui/ProgressBar";
@@ -84,6 +86,8 @@ interface CampaignWizardProps {
 }
 
 export default function CampaignWizard({ customPreset = false }: CampaignWizardProps) {
+  const { t } = useTranslation();
+  const toLocalized = useLocalizedPath();
   const navigate = useNavigate();
   const createNewCampaign = useGameStore((state) => state.createNewCampaign);
   const startingTemplate = customPreset
@@ -254,7 +258,7 @@ export default function CampaignWizard({ customPreset = false }: CampaignWizardP
     };
     try {
       const campaign = createNewCampaign(config);
-      navigate(`/play/${campaign.id}/world`);
+      navigate(toLocalized(`/play/${campaign.id}/world`));
     } catch (error) {
       setError(
         error instanceof Error
@@ -293,8 +297,8 @@ export default function CampaignWizard({ customPreset = false }: CampaignWizardP
   return (
     <div className="space-y-6 ls-fade-in">
       <SEO
-        title={`${customPreset ? "Adventure Creator" : "New Campaign"} — Literal Storyboard`}
-        description="Choose a template, generate a world, build a character, and recruit a starting companion for your persistent fantasy RPG campaign."
+        title={customPreset ? t("pagesMeta.creator.title") : t("pagesMeta.new.title")}
+        description={customPreset ? t("pagesMeta.creator.description") : t("pagesMeta.new.description")}
       />
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>

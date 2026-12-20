@@ -54,6 +54,10 @@ if (base) {
     const missing = [...baseFlat.keys()].filter((key) => !flat.has(key));
     const extra = [...flat.keys()].filter((key) => !baseFlat.has(key));
     const empty = [...flat.entries()].filter(([, value]) => typeof value === "string" && value.trim() === "").map(([key]) => key);
+    const corrupted = [...flat.entries()]
+      .filter(([, value]) => typeof value === "string" && (/\\u[0-9a-fA-F]{4}/.test(value) || /%[0-9A-F]{2}/.test(value)))
+      .map(([key]) => key);
+    const sameAsBase = [...flat.entries()].filter(([key, value]) => value === baseFlat.get(key)).length;
     const mismatched = [];
 
     for (const [key, value] of baseFlat) {
@@ -65,11 +69,14 @@ if (base) {
       }
     }
 
-    const problems = missing.length + extra.length + empty.length + mismatched.length;
-    console.log(`${problems === 0 ? "OK" : "FAIL"} ${code}: ${flat.size} strings`);
+    const tooManyUntranslated = sameAsBase > 80;
+    const problems = missing.length + extra.length + empty.length + corrupted.length + mismatched.length + (tooManyUntranslated ? 1 : 0);
+    console.log(`${problems === 0 ? "OK" : "FAIL"} ${code}: ${flat.size} strings (${sameAsBase} shared/proper-noun matches)`);
     if (missing.length) console.error(`  Missing keys: ${missing.slice(0, 12).join(", ")}${missing.length > 12 ? "…" : ""}`);
     if (extra.length) console.error(`  Extra keys: ${extra.slice(0, 12).join(", ")}${extra.length > 12 ? "…" : ""}`);
     if (empty.length) console.error(`  Empty values: ${empty.slice(0, 12).join(", ")}${empty.length > 12 ? "…" : ""}`);
+    if (corrupted.length) console.error(`  Corrupted encoding in keys: ${corrupted.slice(0, 12).join(", ")}${corrupted.length > 12 ? "…" : ""}`);
+    if (tooManyUntranslated) console.error(`  Too many untranslated strings identical to ${baseLocale}: ${sameAsBase}`);
     for (const issue of mismatched.slice(0, 12)) console.error(`  Placeholder mismatch: ${issue}`);
     if (problems > 0) process.exitCode = 1;
   }

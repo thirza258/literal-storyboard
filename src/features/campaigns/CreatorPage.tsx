@@ -1,13 +1,17 @@
+import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import SEO from "../../components/SEO";
+import { useLocalizedPath } from "../../i18n/useLocalizedNavigation";
 import CampaignWizard from "./CampaignWizard";
 
 export default function CreatorPage() {
+  const { t } = useTranslation();
+  const toLocalized = useLocalizedPath();
   return (
     <div className="space-y-6">
       <SEO
-        title="Adventure Creator — Literal Storyboard"
-        description="Build a custom fantasy campaign from your own premise, lore, restrictions, and starting point. The engine guarantees a valid, connected, persistent world."
+        title={t("pagesMeta.creator.title")}
+        description={t("pagesMeta.creator.description")}
       />
       <section className="rounded-2xl border border-amber-500/25 bg-gradient-to-br from-amber-500/10 via-slate-950 to-slate-950 p-5 sm:p-8">
         <p className="text-[11px] font-bold uppercase tracking-widest text-amber-400">Controlled template creator</p>
@@ -19,7 +23,7 @@ export default function CreatorPage() {
           changing campaign saves.
         </p>
         <div className="mt-4 flex flex-wrap gap-3 text-xs text-slate-400">
-          <Link to="/campaigns" className="font-semibold text-amber-400 hover:text-amber-300">
+          <Link to={toLocalized("/campaigns")} className="font-semibold text-amber-400 hover:text-amber-300">
             View existing campaigns →
           </Link>
           <span>·</span>

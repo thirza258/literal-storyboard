@@ -1,6 +1,8 @@
 import { useMemo, useRef, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { useNavigate } from "react-router-dom";
 import SEO from "../../components/SEO";
+import { useLocalizedPath } from "../../i18n/useLocalizedNavigation";
 import Button from "../../components/ui/Button";
 import Modal from "../../components/ui/Modal";
 import Panel from "../../components/ui/Panel";
@@ -13,6 +15,8 @@ import { cn, formatDate, formatDuration, titleCase } from "../../lib/format";
 type Filter = "all" | "active" | "completed" | "archived";
 
 export default function CampaignsPage() {
+  const { t } = useTranslation();
+  const toLocalized = useLocalizedPath();
   const navigate = useNavigate();
   const library = useGameStore((state) => state.library);
   const loadCampaignById = useGameStore((state) => state.loadCampaignById);
@@ -100,8 +104,8 @@ export default function CampaignsPage() {
   return (
     <div className="space-y-6 ls-fade-in">
       <SEO
-        title="My Campaigns — Literal Storyboard"
-        description="Manage persistent fantasy campaigns: continue, load save slots, rename, duplicate, export, archive, delete, or import a campaign."
+        title={t("pagesMeta.campaigns.title")}
+        description={t("pagesMeta.campaigns.description")}
       />
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
@@ -116,7 +120,7 @@ export default function CampaignsPage() {
           <Button variant="ghost" onClick={() => fileRef.current?.click()}>
             Import campaign
           </Button>
-          <Button variant="gold" onClick={() => navigate("/new")}>
+          <Button variant="gold" onClick={() => navigate(toLocalized("/new"))}>
             + New campaign
           </Button>
           <input

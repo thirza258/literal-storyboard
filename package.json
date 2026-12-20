@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "tsc && vite build && node scripts/prerender-seo.mjs",
     "lint": "eslint . --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
     "test": "vitest run",
@@ -16,8 +16,10 @@
   "dependencies": {
     "@aws-amplify/ui-react": "^6.15.5",
     "aws-amplify": "^6.20.0",
+    "i18next": "^27.2.15",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
+    "react-i18next": "^18.0.4",
     "react-router-dom": "^7.18.2",
     "zustand": "^5.1.0"
   },

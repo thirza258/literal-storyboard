@@ -1,21 +1,23 @@
 import { useEffect } from "react";
+import { useTranslation } from "react-i18next";
 import { Link, NavLink, Navigate, Outlet, useNavigate, useParams } from "react-router-dom";
 import { useGameStore } from "../../game/state/gameStore";
 import { effectiveMaxHp } from "../../game/engine/inventory";
 import { formatTime } from "../../game/engine/core";
+import { useLocalizedPath } from "../../i18n/useLocalizedNavigation";
 import { cn, formatNumber } from "../../lib/format";
 import Button from "../../components/ui/Button";
 
 const TABS = [
-  { path: "world", label: "World", icon: "🗺️" },
-  { path: "story", label: "Story", icon: "🎭" },
-  { path: "character", label: "Character", icon: "🧬" },
-  { path: "party", label: "Party", icon: "👥" },
-  { path: "quests", label: "Quests", icon: "📜" },
-  { path: "inventory", label: "Inventory", icon: "🎒" },
-  { path: "journal", label: "Journal", icon: "🪶" },
-  { path: "codex", label: "Codex", icon: "📖" },
-];
+  { path: "world", key: "world", icon: "🗺️" },
+  { path: "story", key: "story", icon: "🎭" },
+  { path: "character", key: "character", icon: "🧬" },
+  { path: "party", key: "party", icon: "👥" },
+  { path: "quests", key: "quests", icon: "📜" },
+  { path: "inventory", key: "inventory", icon: "🎒" },
+  { path: "journal", key: "journal", icon: "🪶" },
+  { path: "codex", key: "codex", icon: "📖" },
+] as const;
 
 function tabClass({ isActive }: { isActive: boolean }) {
   return cn(
@@ -27,6 +29,8 @@ function tabClass({ isActive }: { isActive: boolean }) {
 }
 
 export default function GameLayout() {
+  const { t } = useTranslation();
+  const toLocalized = useLocalizedPath();
   const { campaignId } = useParams<{ campaignId: string }>();
   const navigate = useNavigate();
   const hydrated = useGameStore((state) => state.hydrated);
@@ -45,18 +49,18 @@ export default function GameLayout() {
     if (!hydrated) return;
     if (campaign?.id === campaignId) return;
     const loaded = loadCampaignById(campaignId);
-    if (!loaded) navigate("/campaigns", { replace: true });
-  }, [campaignId, campaign?.id, hydrated, loadCampaignById, navigate]);
+    if (!loaded) navigate(toLocalized("/campaigns"), { replace: true });
+  }, [campaignId, campaign?.id, hydrated, loadCampaignById, navigate, toLocalized]);
 
-  if (!campaignId) return <Navigate to="/campaigns" replace />;
+  if (!campaignId) return <Navigate to={toLocalized("/campaigns")} replace />;
   if (!campaign || campaign.id !== campaignId) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-[#0a0a0f] p-6 text-slate-200">
         <div className="space-y-3 text-center">
           <div className="mx-auto h-8 w-8 animate-spin rounded-full border-2 border-amber-400 border-t-transparent" />
           <p className="font-cinzel text-sm text-amber-300">Opening your campaign…</p>
-          <Link to="/campaigns" className="text-xs text-slate-400 hover:text-amber-300">
-            Back to campaigns
+          <Link to={toLocalized("/campaigns")} className="text-xs text-slate-400 hover:text-amber-300">
+            {t("common.myCampaigns")}
           </Link>
         </div>
       </div>
@@ -74,12 +78,12 @@ export default function GameLayout() {
       <header className="fixed inset-x-0 top-0 z-40 border-b border-amber-500/25 bg-[#0a0a0f]/95 backdrop-blur-md">
         <div className="flex h-16 items-center gap-2 px-2 sm:gap-4 sm:px-4">
           <Link
-            to="/"
+            to={toLocalized("/")}
             className="flex shrink-0 items-center gap-2 rounded-lg px-2 py-1.5 text-slate-300 hover:bg-slate-800/70 hover:text-amber-300"
-            aria-label="Back to Game Hub"
+            aria-label={t("common.returnToHub")}
           >
             <span aria-hidden="true">⌂</span>
-            <span className="hidden text-xs font-semibold sm:inline">Hub</span>
+            <span className="hidden text-xs font-semibold sm:inline">{t("nav.hub")}</span>
           </Link>
           <div className="min-w-0 flex-1">
             <p className="truncate font-cinzel text-sm font-bold text-slate-100 sm:text-base">{campaign.name}</p>
@@ -156,9 +160,9 @@ export default function GameLayout() {
               💾
             </Button>
             <Link
-              to="/settings"
+              to={toLocalized("/settings")}
               className="rounded-lg border border-slate-700 px-2.5 py-2 text-xs text-slate-300 hover:border-amber-500/50 hover:text-amber-200"
-              aria-label="Settings"
+              aria-label={t("common.settings")}
             >
               ⚙️
             </Link>
@@ -178,7 +182,7 @@ export default function GameLayout() {
                 }
               >
                 <span aria-hidden="true">{tab.icon}</span>
-                {tab.label}
+                {t(`game.${tab.key}`)}
                 {tab.path === "story" && hasScene && (
                   <span className="absolute right-0.5 top-0.5 h-1.5 w-1.5 rounded-full bg-emerald-400" aria-label="Active scene" />
                 )}
@@ -196,7 +200,7 @@ export default function GameLayout() {
               {TABS.map((tab) => (
                 <NavLink key={tab.path} to={tab.path} className={tabClass}>
                   <span aria-hidden="true">{tab.icon}</span>
-                  <span className="flex-1">{tab.label}</span>
+                  <span className="flex-1">{t(`game.${tab.key}`)}</span>
                   {tab.path === "story" && hasScene && <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />}
                   {tab.path === "quests" && activeQuests > 0 && (
                     <span className="rounded bg-black/20 px-1 text-[9px] font-bold">{activeQuests}</span>
@@ -212,10 +216,10 @@ export default function GameLayout() {
               <p className="mt-1">Autosaves after every consequential action.</p>
             </div>
             <Link
-              to="/campaigns"
+              to={toLocalized("/campaigns")}
               className="flex items-center justify-center gap-1.5 rounded-lg border border-slate-800 px-2 py-2 text-xs text-slate-400 hover:border-amber-500/40 hover:text-amber-200"
             >
-              🏰 All campaigns
+              🏰 {t("common.myCampaigns")}
             </Link>
           </div>
         </aside>

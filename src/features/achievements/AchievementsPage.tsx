@@ -1,11 +1,15 @@
+import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import SEO from "../../components/SEO";
+import { useLocalizedPath } from "../../i18n/useLocalizedNavigation";
 import Panel from "../../components/ui/Panel";
 import { ACHIEVEMENTS, evaluateAchievements } from "../../game/data/achievements";
 import { useGameStore } from "../../game/state/gameStore";
 import { cn } from "../../lib/format";
 
 export default function AchievementsPage() {
+  const { t } = useTranslation();
+  const toLocalized = useLocalizedPath();
   const campaign = useGameStore((state) => state.campaign);
   const library = useGameStore((state) => state.library);
   const summaries = library.map((entry) => entry.summary);
@@ -22,8 +26,8 @@ export default function AchievementsPage() {
   return (
     <div className="space-y-6 ls-fade-in">
       <SEO
-        title="Achievements — Literal Storyboard"
-        description="Track discoveries, relationships, battles, crafting, and campaign endings across your persistent fantasy campaigns."
+        title={t("pagesMeta.achievements.title")}
+        description={t("pagesMeta.achievements.description")}
       />
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
@@ -41,7 +45,7 @@ export default function AchievementsPage() {
           </span>
         ) : (
           <Link
-            to="/campaigns"
+            to={toLocalized("/campaigns")}
             className="rounded-xl border border-slate-700 px-3 py-2 text-xs font-semibold text-slate-300 hover:border-amber-500/50"
           >
             Open My Campaigns →

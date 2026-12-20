@@ -45,7 +45,9 @@
     "myCampaigns": "Kampanye Saya",
     "adventureCreator": "Pembuat Petualangan",
     "newCampaign": "Kampanye Baru",
-    "gameHub": "Pusat Permainan"
+    "gameHub": "Pusat Permainan",
+    "language": "Bahasa",
+    "selectLanguage": "Pilih bahasa"
   },
   "nav": {
     "aiAgents": "Agen AI",
@@ -707,5 +709,42 @@
     "title": "Jalan ini tidak ada di peta.",
     "body": "Halaman yang Anda cari tidak ada, atau tautan kampanye tidak lengkap.",
     "back": "Kembali ke Pusat Permainan"
+  },
+  "settings": {
+    "language": {
+      "title": "Bahasa",
+      "subtitle": "Pilih bahasa antarmuka untuk pusat permainan, navigasi, dan halaman hukum.",
+      "description": "Mengubah bahasa akan memperbarui URL dan menjaga halaman tetap dapat diindeks mesin pencari dalam setiap bahasa yang didukung."
+    }
+  },
+  "pagesMeta": {
+    "new": {
+      "title": "Kampanye Baru — Literal Storyboard",
+      "description": "Buat kampanye RPG fantasi persisten: pilih templat, hasilkan dunia berbenih, bangun karakter, dan rekrut rekan."
+    },
+    "creator": {
+      "title": "Pembuat Petualangan — Literal Storyboard",
+      "description": "Bangun kampanye fantasi kustom dari premis, lore, batasan, dan titik awal Anda sendiri. Mesin menjamin dunia yang valid, terhubung, dan persisten."
+    },
+    "campaigns": {
+      "title": "Kampanye Saya — Literal Storyboard",
+      "description": "Kelola, lanjutkan, ganti nama, duplikasi, ekspor, impor, arsipkan, atau hapus kampanye RPG fantasi persisten Anda."
+    },
+    "achievements": {
+      "title": "Pencapaian — Literal Storyboard",
+      "description": "Lacak penemuan, hubungan, pertempuran, kerajinan, dan akhir kampanye di seluruh kampanye fantasi persisten Anda."
+    },
+    "settings": {
+      "title": "Pengaturan — Literal Storyboard",
+      "description": "Konfigurasikan perutean model AI, batasan konten, bahasa, aksesibilitas, kecepatan dialog, teks-ke-ucapan, simpanan, dan penyimpanan lokal."
+    },
+    "profile": {
+      "title": "Profil — Literal Storyboard",
+      "description": "Profil pemain lokal Anda, statistik kampanye, waktu bermain, dan pencapaian. Tidak memerlukan akun atau sinkronisasi awan."
+    },
+    "notFound": {
+      "title": "Halaman tidak ditemukan — Literal Storyboard",
+      "description": "Halaman yang diminta tidak dapat ditemukan."
+    }
   }
 }

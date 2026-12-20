@@ -45,7 +45,9 @@
     "myCampaigns": "My Campaigns",
     "adventureCreator": "Adventure Creator",
     "newCampaign": "New Campaign",
-    "gameHub": "Game Hub"
+    "gameHub": "Game Hub",
+    "language": "Language",
+    "selectLanguage": "Select language"
   },
   "nav": {
     "aiAgents": "AI Agents",
@@ -707,5 +709,42 @@
     "title": "This road is not on the map.",
     "body": "The page you were looking for does not exist, or the campaign link is incomplete.",
     "back": "Return to the Game Hub"
+  },
+  "settings": {
+    "language": {
+      "title": "Language",
+      "subtitle": "Choose the interface language for the hub, navigation, and legal pages.",
+      "description": "Changing the language updates the URL and keeps pages search-indexable in each supported language."
+    }
+  },
+  "pagesMeta": {
+    "new": {
+      "title": "New Campaign — Literal Storyboard",
+      "description": "Create a persistent fantasy RPG campaign: choose a template, generate a seeded world, build a character, and recruit a companion."
+    },
+    "creator": {
+      "title": "Adventure Creator — Literal Storyboard",
+      "description": "Build a custom fantasy campaign from your own premise, lore, restrictions, and starting point. The engine guarantees a valid, connected, persistent world."
+    },
+    "campaigns": {
+      "title": "My Campaigns — Literal Storyboard",
+      "description": "Manage, resume, rename, duplicate, export, import, archive, or delete your persistent fantasy RPG campaigns."
+    },
+    "achievements": {
+      "title": "Achievements — Literal Storyboard",
+      "description": "Track discoveries, relationships, battles, crafting, and campaign endings across your persistent fantasy campaigns."
+    },
+    "settings": {
+      "title": "Settings — Literal Storyboard",
+      "description": "Configure AI model routing, content boundaries, language, accessibility, dialogue speed, text-to-speech, saves, and local storage."
+    },
+    "profile": {
+      "title": "Profile — Literal Storyboard",
+      "description": "Your local player profile, campaign statistics, playtime, and achievements. No account or cloud sync required."
+    },
+    "notFound": {
+      "title": "Page not found — Literal Storyboard",
+      "description": "The requested page could not be found."
+    }
   }
 }

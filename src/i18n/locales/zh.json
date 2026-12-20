@@ -45,7 +45,9 @@
     "myCampaigns": "我的战役",
     "adventureCreator": "冒险创建器",
     "newCampaign": "新战役",
-    "gameHub": "游戏中心"
+    "gameHub": "游戏中心",
+    "language": "语言",
+    "selectLanguage": "选择语言"
   },
   "nav": {
     "aiAgents": "AI 智能体",
@@ -707,5 +709,42 @@
     "title": "此路不在地图之上。",
     "body": "您寻找的页面并不存在，或战役链接不完整。",
     "back": "返回游戏中心"
+  },
+  "settings": {
+    "language": {
+      "title": "语言",
+      "subtitle": "选择游戏中心、导航栏与法律页面的界面语言。",
+      "description": "切换语言会更新 URL，确保每种受支持语言的页面都能被搜索引擎索引。"
+    }
+  },
+  "pagesMeta": {
+    "new": {
+      "title": "新战役 — Literal Storyboard",
+      "description": "创建持久奇幻 RPG 战役：选择模板、生成带种子的世界、塑造角色并招募伙伴。"
+    },
+    "creator": {
+      "title": "冒险创建器 — Literal Storyboard",
+      "description": "依据您自己的前提、传说、限制与起点打造自定义奇幻战役。引擎确保世界有效、连通且持久。"
+    },
+    "campaigns": {
+      "title": "我的战役 — Literal Storyboard",
+      "description": "管理、继续、重命名、复制、导出、导入、归档或删除您保存的持久奇幻 RPG 战役。"
+    },
+    "achievements": {
+      "title": "成就 — Literal Storyboard",
+      "description": "追踪您持久奇幻战役中的发现、关系、战斗、制作与战役结局。"
+    },
+    "settings": {
+      "title": "设置 — Literal Storyboard",
+      "description": "配置 AI 模型路由、内容边界、语言、无障碍、对话速度、文字转语音、存档与本地存储。"
+    },
+    "profile": {
+      "title": "个人资料 — Literal Storyboard",
+      "description": "您的本地玩家资料、战役统计、游戏时长与成就。无需账户或云同步。"
+    },
+    "notFound": {
+      "title": "页面未找到 — Literal Storyboard",
+      "description": "无法找到请求的页面。"
+    }
   }
 }

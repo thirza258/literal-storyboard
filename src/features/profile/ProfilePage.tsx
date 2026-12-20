@@ -1,6 +1,8 @@
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 import { Link, useNavigate } from "react-router-dom";
 import SEO from "../../components/SEO";
+import { useLocalizedPath } from "../../i18n/useLocalizedNavigation";
 import Button from "../../components/ui/Button";
 import Panel from "../../components/ui/Panel";
 import ProgressBar from "../../components/ui/ProgressBar";
@@ -9,6 +11,8 @@ import { storageEstimate } from "../../game/state/persistence";
 import { formatDate, formatDuration } from "../../lib/format";
 
 export default function ProfilePage() {
+  const { t } = useTranslation();
+  const toLocalized = useLocalizedPath();
   const navigate = useNavigate();
   const settings = useGameStore((state) => state.settings);
   const updateSettings = useGameStore((state) => state.updateSettings);
@@ -41,8 +45,8 @@ export default function ProfilePage() {
   return (
     <div className="space-y-6 ls-fade-in">
       <SEO
-        title="Profile — Literal Storyboard"
-        description="Your local player profile, campaign statistics, playtime, and achievements. No account or cloud sync required."
+        title={t("pagesMeta.profile.title")}
+        description={t("pagesMeta.profile.description")}
       />
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div className="flex items-center gap-4">
@@ -195,7 +199,10 @@ export default function ProfilePage() {
             <p className="text-[11px] leading-relaxed text-slate-400">
               No account is created. No campaign data is uploaded by this application. AI requests, when enabled,
               send only the current scene context to OpenRouter; API keys are supplied by you at build time. See the{" "}
-              <Link to="/privacy" className="text-amber-400 hover:text-amber-300">
+              <Link
+                to={toLocalized("/privacy")}
+                className="text-amber-400 hover:text-amber-300"
+              >
                 privacy policy
               </Link>
               .

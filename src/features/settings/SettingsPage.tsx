@@ -1,6 +1,9 @@
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import SEO from "../../components/SEO";
+import { LOCALES, type Locale } from "../../i18n/languages";
+import { useLocale, useLocalizedPath, useSwitchLocale } from "../../i18n/useLocalizedNavigation";
 import Button from "../../components/ui/Button";
 import Panel from "../../components/ui/Panel";
 import ProgressBar from "../../components/ui/ProgressBar";
@@ -59,6 +62,10 @@ function Toggle({
 }
 
 export default function SettingsPage() {
+  const { t } = useTranslation();
+  const locale = useLocale();
+  const toLocalized = useLocalizedPath();
+  const switchLocale = useSwitchLocale();
   const settings = useGameStore((state) => state.settings);
   const updateSettings = useGameStore((state) => state.updateSettings);
   const campaign = useGameStore((state) => state.campaign);
@@ -86,12 +93,12 @@ export default function SettingsPage() {
   return (
     <div className="space-y-6 ls-fade-in">
       <SEO
-        title="Settings — Literal Storyboard"
-        description="Configure AI model routing, content boundaries, accessibility, dialogue speed, text-to-speech, saves, and local storage."
+        title={t("pagesMeta.settings.title")}
+        description={t("pagesMeta.settings.description")}
       />
       <div>
         <p className="text-[11px] font-bold uppercase tracking-widest text-amber-400">Preferences</p>
-        <h1 className="mt-1 font-cinzel text-3xl font-bold text-slate-100 sm:text-4xl">Settings</h1>
+        <h1 className="mt-1 font-cinzel text-3xl font-bold text-slate-100 sm:text-4xl">{t("common.settings")}</h1>
         <p className="mt-2 max-w-2xl text-sm text-slate-400">
           All settings are stored in this browser. The game is local-first: no account, no cloud sync, and no AWS
           configuration is required.
@@ -138,6 +145,26 @@ export default function SettingsPage() {
                 </p>
               )}
             </div>
+          </div>
+        </Panel>
+
+        <Panel title={t("settings.language.title")} subtitle={t("settings.language.subtitle")}>
+          <div className="space-y-3">
+            <label className="block rounded-xl border border-slate-800 bg-slate-900/40 p-3">
+              <span className="block text-xs font-semibold text-slate-200">{t("common.selectLanguage")}</span>
+              <select
+                value={locale}
+                onChange={(event) => switchLocale(event.target.value as Locale)}
+                className="mt-1.5 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-slate-100 focus:border-amber-400 focus:outline-none"
+              >
+                {LOCALES.map((item) => (
+                  <option key={item.code} value={item.code}>
+                    {item.nativeName} ({item.label})
+                  </option>
+                ))}
+              </select>
+            </label>
+            <p className="text-[11px] leading-relaxed text-slate-400">{t("settings.language.description")}</p>
           </div>
         </Panel>
 
@@ -282,7 +309,7 @@ export default function SettingsPage() {
                     Re-summarise
                   </Button>
                   <Link
-                    to="/campaigns"
+                    to={toLocalized("/campaigns")}
                     className="inline-flex items-center rounded-lg border border-slate-700 px-3 py-1.5 text-xs font-semibold text-slate-300 hover:border-amber-500/40"
                   >
                     Manage saves

@@ -45,7 +45,9 @@
     "myCampaigns": "Mis campañas",
     "adventureCreator": "Creador de aventuras",
     "newCampaign": "Nueva campaña",
-    "gameHub": "Centro de Juego"
+    "gameHub": "Centro de Juego",
+    "language": "Idioma",
+    "selectLanguage": "Seleccionar idioma"
   },
   "nav": {
     "aiAgents": "Agentes de IA",
@@ -707,5 +709,42 @@
     "title": "Este camino no está en el mapa.",
     "body": "La página que buscaba no existe o el enlace de la campaña está incompleto.",
     "back": "Volver al Centro de Juego"
+  },
+  "settings": {
+    "language": {
+      "title": "Idioma",
+      "subtitle": "Elija el idioma de la interfaz para el centro de juego, la navegación y las páginas legales.",
+      "description": "Cambiar el idioma actualiza la URL y mantiene las páginas indexables por buscadores en cada idioma compatible."
+    }
+  },
+  "pagesMeta": {
+    "new": {
+      "title": "Nueva campaña — Literal Storyboard",
+      "description": "Cree una campaña RPG de fantasía persistente: elija una plantilla, genere un mundo con semilla, cree un personaje y reclute un compañero."
+    },
+    "creator": {
+      "title": "Creador de aventuras — Literal Storyboard",
+      "description": "Construya una campaña de fantasía personalizada con su propia premisa, trasfondo, restricciones y punto de partida. El motor garantiza un mundo válido, conectado y persistente."
+    },
+    "campaigns": {
+      "title": "Mis campañas — Literal Storyboard",
+      "description": "Gestione, continúe, renombre, duplique, exporte, importe, archive o elimine sus campañas RPG de fantasía persistentes."
+    },
+    "achievements": {
+      "title": "Logros — Literal Storyboard",
+      "description": "Siga los descubrimientos, relaciones, batallas, artesanía y finales de sus campañas de fantasía persistentes."
+    },
+    "settings": {
+      "title": "Ajustes — Literal Storyboard",
+      "description": "Configure el enrutamiento de modelos de IA, límites de contenido, idioma, accesibilidad, velocidad de diálogo, texto a voz, guardados y almacenamiento local."
+    },
+    "profile": {
+      "title": "Perfil — Literal Storyboard",
+      "description": "Su perfil de jugador local, estadísticas de campaña, tiempo de juego y logros. No requiere cuenta ni sincronización en la nube."
+    },
+    "notFound": {
+      "title": "Página no encontrada — Literal Storyboard",
+      "description": "No se pudo encontrar la página solicitada."
+    }
   }
 }
